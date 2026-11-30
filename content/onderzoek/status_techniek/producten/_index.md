@@ -7,10 +7,10 @@ title: "Producten"
 
 Toegangsverlening is een groeimarkt. Gedistribueerde architectuur met microservices en in het algemeen toenemende gegevensuitwisseling maken dat er een sterk toenemende vraag is naar praktische oplossingen. Commerciële partijen zien dat implementatie technisch en organisatorisch lastig is en springen daarop in. Er zijn gesloten implementaties van open standaarden gekomen, open implementaties zijn gesloten en er worden betaalde diensten en extensies op open implementaties geboden.
  
-Hier volgt een inventarisatie van de beschikbare producten verdeeld in open en closed source, gevolgd door de [API-gateways](#gateways) die als Policy Enforcement Point (PEP) kunnen dienen.
+Hier volgt een inventarisatie van de beschikbare producten verdeeld in [beslispunten (PDP)](beslispunten) en [beheermodules](beheer), gevolgd door de [API-gateways](#gateways) die als Policy Enforcement Point (PEP) kunnen dienen.
 {{< /chapter/section >}}
 
-{{< chapter/section title="Open source" id="open" level="3">}} 
+{{< chapter/section title="Beslispunten" id="beslispunten" level="3">}} 
 Er zijn veel implementaties beschikbaar. Voor de test is gekozen voor de partijen die opvallen als ‘grootste’. Dat begrip is relatief: Amazon Verified Permissions is waarschijnlijk het grootst in aantal transacties, omdat het toegang tot AWS regelt. Open Source Agent (OPA) daarentegen is leidend in aantal downloads en implementaties.
 Dit zijn de geteste implementaties met de daarbij behorende regeltalen:
 
@@ -29,8 +29,10 @@ Een eerste kanttekening is wel dat toegangsregels geschreven in al deze talen la
 Een tweede kanttekening is dat deze implementaties allemaal losse policy engines zijn: in principe alleen een PDP. Een complete oplossing omvat echt ook [beheer](/ftv/toepassen/functioneel). Testen, versiebeheer, distributie, monitoring en auditing zijn belangrijke taken die een PDP niet oplost.
 {{< /chapter/section >}}
 
-{{< chapter/section title="Closed source" id="closed" level="3">}}
+{{< chapter/section title="Complete beheeroplossingen" id="beheer" level="3">}}
 In het commerciële domein zijn completere oplossingen beschikbaar. Een goede recente inventarisatie van de markt is [de inventarisatie van KuppingerCole](https://www.kuppingercole.com/research/lc80819/policy-based-access-management).
+
+Lopende het project werd door FTV ook een eigen marktonderzoek van commerciële autorisatie-oplossingen gedaan. Dit gebeurt door eigen tests en vooral door gesprekken met de leveranciers zelf. Er werd gekeken naar compleetheid, adoptie van standaarden en koppelingen naar aanpalende systemen zoals Identity and Access Management (IAM). 
 
 Voor dit onderzoek zijn verschillende partijen benaderd met het verzoek om informatie en een demonstratie. In onderstaande tabel een overzicht van de partijen. Neem voor meer informatie over de gevoerde gesprekken contact op met [ftv@ictu.nl](mailto:ftv@ictu.nl). 
 
@@ -45,6 +47,8 @@ Voor dit onderzoek zijn verschillende partijen benaderd met het verzoek om infor
 | [Immuta](https://www.immuta.com/)                                                  | [Link](https://www.immuta.com/product/policy-entitlement-engine/) |
 | [Okta](https://www.okta.com/)                                                      | https://www.okta.com/products/customer-identity/                  |
 | [Poort 8](https://www.poort8.nl/)                                                  | https://www.poort8.nl/                                            |
+
+[Het resultaat van het onderzoek]({{< param baseDirectory >}}toepassen/implementatie/softwarekeus) is geen koopadvies, maar een handreiking over hoe tot een keus te komen.
 
 {{< /chapter/section >}}
 

@@ -29,11 +29,6 @@ Dit zijn de bekendste talen voor het vastleggen van toegangsregels met bijbehore
 
   XACML wordt actief gebruikt, al verliest het terrein aan nieuwere talen en implementaties.
 
-- [Open Digital Rights Language (ODRL)](https://en.wikipedia.org/wiki/ODRL) is een W3C-beheerde standaard, specifiek ontworpen om rechten vast te leggen op digitale media, zoals muziek en film. De notatie is compact,
-  er zijn vele implementaties van, waarvan een aantal open source. Daar is het W3C-referentie-model in RDF en OWL de bekendste van.
-  De functies zijn vrij specifiek voor mediarechten, maar als ze voldoen aan de behoefte is het een serieuze optie.
-  Nadeel is dat er geen optie is om voorwaarden (obligations) te verbinden aan toestemming.
-
 - [Cedar](https://github.com/cedar-policy) is een open source taal die door Amazon wordt beheerd en intensief gebruikt in AWS.
   Het is een compacte notatie en kan geautomatiseerd worden omgezet in JSON voor machineverwerking.
 
@@ -41,9 +36,44 @@ Dit zijn de bekendste talen voor het vastleggen van toegangsregels met bijbehore
   Meerdere partijen hebben engines gebouwd die CEL lezen.
 
 - [Rego](https://www.openpolicyagent.org/docs/latest/#rego) is een taal die ontwikkeld is door Styra, een commerciële partij, en daarna gedoneerd aan de [Cloud Native Computing Foundation (CNCF)](https://www.cncf.io/).
-  Rego is speciaal ontworpen om gebruikt te worden in Styra's [Open Policy Agent (OPA)](https://www.openpolicyagent.org/). Rego ligt dichter bij een programmeertaal dan bij specificatie-achtige talen zoals XACML en ODRL, waardoor het maken van tools voor schrijven, lezen en analyseren moeilijker is. Rego is vooral populair bij programmeurs.
+  Rego is speciaal ontworpen om gebruikt te worden in Styra's [Open Policy Agent (OPA)](https://www.openpolicyagent.org/). Rego ligt dichter bij een programmeertaal dan bij specificatie-achtige talen zoals XACML en ODRL, waardoor het maken van tools voor schrijven, lezen en analyseren moeilijker is. Rego is vooral populair bij programmeurs. Het bedrijf Styra is in de loop van 2026 ten val gekomen, en de engine met een groot deel van de commerciele omgeving is als [OPA Control Plane](https://www.openpolicyagent.org/docs/ocp) publiek beschikbaar gekomen.
 
-Andere talen zoals [EPAL](https://www.w3.org/2003/p3p-ws/pp/ibm3.html) en [Sentinal](https://developer.hashicorp.com/sentinel) zijn niet-open source, en vallen daarom af.
+- [OpenFGA](https://openfga.dev/docs/configuration-language) is een relatiegedreven taal, specifiek horend bij het producct met dezelfde naam. De toegang wordt uitgedrukt in relaties tussen gebruikers en resources, bestanden en mappen, objecten en eigenschappen, etc. OpenFGA leent zich daarom ook het beste voor situaties waar het informatiemodel van het te beveiligen systeem ook met relaties werkt, zowel netwerk als hiërarchie. Denk aan een hiërarchisch bestandssysteem of een grafenmodel.
+
+- Javascript. Als overbekende en generiek inzetbare taal kan Javascript ook gebruikt worden voor externe policies. [Keycloak](https://www.keycloak.org/) is het eerste product dat hiermee experimenteert.
+  
+Een aantal talen zoals [EPAL](https://www.w3.org/2003/p3p-ws/pp/ibm3.html) en [Sentinal](https://developer.hashicorp.com/sentinel) zijn niet-open source, en vallen daarom af.
+
+{{< /chapter/section >}} 
+
+{{< chapter/section title="En ODRL dan?" level="4">}}
+
+[Open Digital Rights Language (ODRL)](https://en.wikipedia.org/wiki/ODRL) verdient een aparte bespreking. ODRL is een W3C-beheerde standaard, ooit specifiek ontworpen om rechten vast te leggen op digitale media, zoals muziek en film. ODRL is geschikt als expressiemodel, om uit te drukken wat er mag, niet mag, onder welke voorwaarden en voor wie. Het is minder geschikt als uitvoeringsmodel; het beschrijft niet hoe het een autorisatieverzoek verwerkt en een beslissing genomen moet worden. ODRL is daarmee niet eenduidig genoeg om als policytaal te dienen: er is geen garantie dat een evaluatie van dezelfde policy in ODRL door twee verschillende engines tot dezelfde beslissing zal leiden.
+
+ODRL is wel de juiste basis om conceptuele (ook wel logische) policies uit te drukken, en is daarom de gekozen basis van register toegangsbeleid. 
+
+Daarnaast is het niet uitgesloten dat in de toekomst ODRL wel geschikt wordt. In de voorgestelde ODRL 3.0 scope zijn  stappen benoemd om tot een interoperabele policylaag te komen, die aan bovenstaande bezwaren zouden kunnen tegemoet komen.
+
+{{< /chapter/section >}}
+
+{{< chapter/section title="Vergelijking" >}}
+
+Om een vergelijking te maken is niet alleen gekeken naar de regeltaal maar ook de engine die de taal uitvoert. Want deze zijn in de praktijk een-op-een: de taal is bedacht door de maker van de engine. Van de combinatie kijken we naar aan aantal kenmerken
+
+1. Is er ondersteuning voor AuthZEN? En zo niet, hoe lastig is die alsnog te realiseren?
+2. Is het mogelijk in beleidsregels de context te vullen, en zo het antwoord van inhoud bovenop ja/nee te voorzien?
+3. Worden AuthZEN Obligations ondersteund, of kan die ondersteuning zelf gerealiseerd worden?
+
+De volgende tabel geeft de resultaten weer:
+
+| Taal      | Engine | Engine met AuthZEN ?                                                                                                                                                                                                       | Ondersteunt context                                                                                                                             | Ondersteunt obligations                             |
+|-----------| --- |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------|
+| Rego      | OPA | Niet standaard. Mogelijk met een community-plugin ([opa-authzen-plugin](https://dev.to/kanywst/i-built-an-opa-plugin-that-turns-it-into-an-authzen-compatible-pdp-i81)), niet van het OPA-project en niet door ons getest. | Ja                                                                                                                                              | Ja                                                  |
+| CEL | Cerbos  | Ja, sinds v0.48 (zonder search).                                                                                                                                                                                           | Ja, maar onze OpenFTV PDP stuurt die nog niet door.                                                                                             | Ja, maar onze OpenFTV PDP stuurt die nog niet door. |
+| Cedar     | cedar-go (library, in onze PDP). Servers: Cedarling, Amazon Verified Permissions, cedar-agent | Niet in Cedar zelf. De Cedarling-sidecar (Janssen) spreekt AuthZEN op een eigen pad, niet door ons getest. Verified Permissions alleen via een AWS-voorbeeld.                                                              | Beperkt (kan alleen simpele tags meesturen. bv. `@reason("leeftijd")`. De OpenFTV PDP zet dat zelf om naar een `context` object in het response. | Nee                                                 |
+| OpenFGA   | OpenFGA-server | Experimenteel (`--experimentals=authzen`).                                                                                                                                                                                 | Nee, geeft alleen `allowed` (ja/nee) terug.                                                                                           | Nee (alleen ja/nee)                              |
+| Keycloak  | Keycloak | Experimenteel (`--features=authzen`).                                                                                                                                                                                      | Beperkt. Het experimentele AuthZEN-endpoint kan een `context` teruggeven, maar de docs tonen alleen een vaste waarde. Een gewone permission-check geeft geen reason. | Beperkt. Een JavaScript-policy kan claims toevoegen aan een toegekende permission. Dat lijkt op een obligation, maar volgt het AuthZEN-profiel niet. |
+
 {{< /chapter/section >}}
 
 {{< chapter/section title="Uitwisselbaarheid talen onderling" >}}
@@ -53,5 +83,14 @@ ingegeven door andere visies op bestandsformaten. En de verschillen worden in st
 Voorlopig is er geen convergentie te zien, aangezien de grote technologiewerelden (Google, Amazon, Microsoft en
 CNCF) elk hun eigen oplossing stevig gevestigd hebben en er vanuit die hoek weinig belang is bij standaardisatie.
 
-Tegelijk zijn er wel degelijk grote overeenkomsten en is een overkoepelende taal in theorie goed mogelijk.
+Tegelijk zijn er wel degelijk grote overeenkomsten en is een overkoepelende taal in theorie goed mogelijk. Voor nu is uitwisselbaarheid nog geen realiteit.
+
+{{< /chapter/section >}}
+
+{{< chapter/section title="Conclusie (november 2026)" >}}
+
+De mogelijkheden die de taal Rego in de engine OPA biedt zijn het breedst. Ook is er een relatief actieve community van otwikkelaars en gebruikers van OPA. OPA heeft de val van Styra overleeft en daarmee veerkracht laten zien. OPA is daarom onze eerste keus.
+
+Er kunnen goede redenen zijn om een andere keus te maken. Tegelijk zit er waarde in de facto standaarden: hoe meer overheidsorganisaties kiezen voor OPA, hoe meer ervaring er is met policies schrijven en is er meer hergebruik van policies mogelijk.
+
 {{< /chapter/section >}}

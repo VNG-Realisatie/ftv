@@ -36,12 +36,11 @@ Toegangsverlening wordt volwassen. Schaalvergroting, gedistribueerde architectuu
 
 {{< chapter/section title="1. Status van de techniek" level="3">}}
 
-
 {{< /chapter/section >}}
 
-{{< chapter/section title="Methodieken" link="../status_techniek/methodieken" level="4">}}
+{{< chapter/section title="Methodieken" level="4">}}
 
-De architectuur van **[Externalized Authorization Management (EAM)](/ftv/methodiek/principes/)** is de meest geschikte keus voor Federatieve Toegangsverlening (FTV).
+Van de [methodieken](../status_techniek/methodieken) is de architectuur van **[Externalized Authorization Management (EAM)](/ftv/methodiek/principes/)** is de meest geschikte keus voor Federatieve Toegangsverlening (FTV).
 EAM voldoet aan de eisen van flexibiliteit en schaalbaarheid. 
 
 Policy-Based Access Control (PBAC), Attribute-Based Access Control (ABAC) en Relationship-Based Access Control (ReBAC) zijn verschillende vormen van Externalized Authorization Management (EAM).
@@ -49,34 +48,36 @@ Er hoeft geen keus gemaakt te worden hiertussen, omdat de meeste systemen allen 
 
 {{< /chapter/section >}}
 
-{{< chapter/section title="Regeltalen" level="4">}}
-
-Er zijn veel [regeltalen](/ftv/onderzoek/status_techniek/regeltalen), waarvan er niet één intrinsiek beter is of een groter marktaandeel heeft. Ze willen allen grotendeels hetzelfde en ontlenen hun bestaansrecht voornamelijk aan het product waaraan ze gekoppeld zijn. 
-
-**FTV zal vooralsnog geen keus maken**. In plaats daarvan wordt gekeken of op termijn de sterkste naar voren komt of een overkoepelende taal of mechanisme ontstaat.
-
-{{< /chapter/section >}}
-
 {{< chapter/section title="Standaarden" level="4">}}
 
-Er zijn pogingen gedaan producten tot standaard te verheffen en daarnaast een aantal meer onafhankelijke initiatieven. De enige open standaard voor EAM die nu daadwerkelijk toepasbaar is en voet aan de grond heeft bij de grote spelers is [AuthZEN](/ftv/methodiek/standaarden#authzen) van de OpenID Foundation.
+Vanuit [GDI-principes](https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/mido/generieke-digitale-infrastructuur-gdi/) gaan afspraken boven standaarden, en standaarden boven voorzieningen. Afspraken zijn niet voldoende om de [doelstellingen](/ftv/waarom) van FTV te halen, standaarden wel. En voorzieningen worden vooralsnog niet gezien als nodig.
 
-**FTV sluit zich bij AuthZEN aan**, en specificeert een profiel en/of extensies daarbovenop voor de Nederlandse overheid. 
-
-AuthZEN spreekt zich niet uit over logging of over de opslag van policies. Dit deel neemt FTV daarom zelf voor haar rekening.
+Qua [standaarden](../status_techniek/standaarden) is het volgende besloten:
+1. Voor ontkoppeling van applicatie en toegangsverlening is gekozen voor [AuthZEN](/ftv/methodiek/standaarden#authzen) van de OpenID Foundation. Daarbovenop specificeert FTV een profiel en extensies voor de Nederlandse overheid, **[NLGov AuthZEN](/ftv/methodiek/authzen-nlgov)**.
+2. Voor logging is een eigen standaard geschreven, **[ADL](/ftv/methodiek/adl)**.
+3. Voor register toegangsbeleid is gekozen voor ODRL. Ook hier heeft FTV een profiel voor de Nederlandse overheid op gemaakt: **[ODRL-AP-NL](/ftv/methodiek/odrl-ap-nl)**.
 
 {{< /chapter/section >}}
 
-{{< chapter/section title="Producten" level="4">}}
+{{< chapter/section title="Regeltalen" level="4">}}
 
-Er zijn veel [open source producten](/ftv/onderzoek/status_techniek/producten#open) beschikbaar, waarvan een aantal belangrijke getest en in principe geschikt zijn bevonden. 
+Er is een aantal [regeltalen getest](/ftv/onderzoek/status_techniek/regeltalen), waarvan er niet één intrinsiek beter. Ze willen allen grotendeels hetzelfde en ontlenen hun bestaansrecht voornamelijk aan het product waaraan ze gekoppeld zijn. 
 
-Dit zijn echter alleen deelvoorzieningen waarmee regels runtime toegepast kunnen worden (Policy Decision points, PDPs). Voor een totaaloplossing zit de uitdaging in schaalbaar en gedistribueerd beheer en operatie. Hiervoor zijn commerciële producten beschikbaar. Vaak zijn deze om een open source PDP gebouwd, als het ware een freemium model.
+Voor nu kiest FTV voor de taal **Rego**, vanwege de relatief goede adoptie en flexibiliteit.
 
-Lopende het project wordt door FTV een marktonderzoek van [commerciële oplossingen](/ftv/onderzoek/status_techniek/producten#closed) gedaan. Dit gebeurt door eigen tests en vooral door gesprekken met de leveranciers zelf. Er wordt gekeken naar compleetheid, adoptie van standaarden en koppelingen naar aanpalende systemen zoals Identity and Access Management (IAM). [Het resultaat van het onderzoek]({{< param baseDirectory >}}toepassen/softwarekeus) zal geen koopadvies worden, maar een handreiking over hoe tot een keus te komen.
 {{< /chapter/section >}}
 
-{{< chapter/section title="API-gateways" link="../status_techniek/producten/gateways" level="4">}}
+{{< chapter/section title="Autorisatiesoftware" level="4">}}
+
+Autorisatie kunnen we functioneel splitsen in een deel handhaving, en een deel beheer. 
+
+Handhaving gaat over het operationeel toepassen van regels en het loggen van beslissingen, door een beslispunt (of Policy Decision Point, PDP of ook wel Engine). Er zijn meerdere open source beslispunten beschikbaar, waarvan een aantal belangrijke [beslispunten zijn getest](/ftv/onderzoek/status_techniek/producten#beslispunten) en in principe geschikt zijn bevonden. Project FTV heeft gekozen voor het beslispunt **OPA**, passend bij de regeltaal Rego.
+
+Voor een totaaloplossing zit de uitdaging het beheer, in schaalbaar en gedistribueerd kunnen schrijven, testen en uitrollen van regels en monitoren van de operatie. Hiervoor zijn commerciële producten beschikbaar. Vaak zijn deze om een open source PDP gebouwd, als het ware een freemium model. Ook hiet zijnde belangrijkste [totaaloplossing getest](/ftv/onderzoek/status_techniek/producten#beheer). FTV kiest geen commerciële oplossing maar heeft een eigen product **OpenFTV** gemaakt.
+
+{{< /chapter/section >}}
+
+{{< chapter/section title="API-gateways" level="4">}}
 
 Een PDP beslist, maar de beslissing moet ook worden afgedwongen door een Policy Enforcement Point (PEP). Bij API's ligt die meestal in de API-gateway. Van de veertien [onderzochte gateways](/ftv/onderzoek/status_techniek/producten/gateways) hebben er drie AuthZEN ingebouwd: OpenFSC, Zuplo (Enterprise) en Traefik Hub. Voor Tyk en APISIX bestaan plug-ins, en de meeste andere gateways bieden een mechanisme waarmee AuthZEN toe te voegen is.
 
