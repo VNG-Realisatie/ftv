@@ -134,3 +134,7 @@
   datum: "2026-11-10"
   link: "actueel/nieuws/20261110werkgroepgraphqladl/"
   beschrijving: "De werkgroep bepaalde haar standpunt over GraphQL en dataminimalisatie, biedt het GraphQL-profiel aan bij OpenID AuthZEN en legde de wijzigingen voor ADL 1.1 vast."
+- titel: "FTV Werkgroep #31: Privacy Cockpit & vervolg ODRL-AP-NL"
+  datum: "2026-11-24"
+  link: "actueel/nieuws/20261124werkgroepprivacycockpit/"
+  beschrijving: "De werkgroep zag hoe gedeelde regels in ODRL toegangsbeleid vanuit de wet en vanuit de dataset inzichtelijk maken, liep de stand van ODRL-AP-NL door en sprak over het vervolg na afloop van het project."

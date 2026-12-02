@@ -47,12 +47,13 @@ De werkgroep vindt elke twee weken plaats op **dinsdag van 10:00 tot 11:00**, on
 
 Data komende werkgroepen:
 
-- [24 november: ODRL-AP-NL subwerkgroepen](https://realisatieibds.nl/groups/view/0056c9ef-5c2e-44f9-a998-e735f1e9ccaa/federatief-datastelsel/events/view/3c0dd0d6-ced0-4c93-a6a7-a8af83f38fb0/werkgroep-federatieve-toegangsverlening-odrl-ap-nl-subwerkgroepen)
+- De volgende sessie is nog niet gepland.
 
 ### Notulen
 
 2026
 
+- 24 november: Privacy Cockpit & vervolg ODRL-AP-NL ([Notulen]({{% relref "privacy-cockpit-odrl-ap-nl" %}}))
 - 10 november: GraphQL-autorisatie & ADL ([Notulen]({{% relref "graphql-autorisatie-adl" %}}))
 - 27 oktober: Structuur ODRL-AP-NL ([Notulen]({{% relref "structuur-odrl-ap-nl" %}}))
 - 29 september: AuthZEN & GraphQL ([Notulen]({{% relref "authzen-graphql" %}}))

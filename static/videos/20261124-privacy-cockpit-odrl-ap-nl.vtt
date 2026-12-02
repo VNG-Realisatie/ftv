@@ -1,0 +1,700 @@
+WEBVTT
+
+00:00:06.116 --> 00:00:16.746
+<v Michiel Trimpe></v>
+
+00:00:19.406 --> 00:00:20.046
+<v Michiel Trimpe></v>
+
+00:00:24.516 --> 00:00:25.236
+<v Marcel Molenaar>Goedemorgen.</v>
+
+00:00:29.406 --> 00:00:30.806
+<v Michiel Trimpe></v>
+
+00:00:42.516 --> 00:00:46.676
+<v Michiel Trimpe>En omdat we op het fieldlab zitten is het een beetje zoeken naar de</v>
+
+00:00:55.616 --> 00:00:57.296
+<v Michiel Trimpe>jou een Teams link geven.</v>
+
+00:01:00.596 --> 00:01:05.416
+<v Michiel Trimpe>Even aan het kijken hoe we de screen sharing dan precies het makkelijkst op kunnen zetten.</v>
+
+00:01:45.766 --> 00:01:45.886
+<v Michiel Trimpe>Oké.</v>
+
+00:01:49.176 --> 00:01:51.456
+<v Michiel Trimpe>Dan moet ik de screen share opzoeken.</v>
+
+00:01:59.936 --> 00:02:08.556
+<v Michiel Trimpe>Yes. Nou, eh welkom allemaal. Volgens mij zie ik geen nieuwe gezichten. Nee.</v>
+
+00:02:11.156 --> 00:02:31.546
+<v Michiel Trimpe>hoeven we geen introductierondje te doen. Eh dus vandaag is weer een eh een ODRL-AP-NL update. Ehm we zitten een beetje aan het einde van het jaar. Is ook aan het einde van de FTV cyclus en project. Dus dit is eh ja, in principe de laatste dedicated ODRL-AP-NL eh brede werkgroep.</v>
+
+00:02:35.906 --> 00:03:11.666
+<v Michiel Trimpe>En we hebben de een agenda eh met drie items. Eh is het eh even kijken, concept van de privacy cockpit. Dus dat we hebben een eh demo gedaan samen of samen voor eh de migratieketen. En daar een nieuw perspectief op ODRL ontwikkeld vanuit een privacy perspectief. Dus daar gaan we jullie even in meenemen. Verder even een update van de ODRL-AP-NL standaard. En een groot item drie: hoe nu verder. En dat gaat waarschijnlijk over de, ja, de projectrealiteit. Is het wat als ik dat nog even toelicht anders, bij iedereen.</v>
+
+00:03:14.196 --> 00:05:02.546
+<v Michiel Trimpe>wat onze projectcontext is. En dan geldt voor eh dat eh Ja, dat eh Nee, want je bent er niet misschien niet bij met het eindstuk inderdaad. Ja. Nee. Dit eh werken vanuit een subsidie van eh BZK voor het inrichten van de standaarden. En dat hebben we nu twee jaar gedaan en is nu aan het einde van het kalenderjaar is dat echt voorbij. En BZK heeft eh ons bedankt voor het werk en het is overgedragen aan Logius en Stas hier en de drie standaarden zijn daar nu in beheer. Waarvan er dus twee GDI vastgesteld zijn en één, ja, waar we nu aan werken is nog niet af. En eh er is nog geen eh pad gelegd, want Logius heeft wel ruimte om de standaarden te beheren, eh maar niet om ze te verder te ontwikkelen. Dus eh nou, we zijn nog in gesprek of we misschien toch nog verder kunnen gaan in een bepaalde vorm eh vanuit andere subsidie, maar niks daarvan is zeker. Dus we zijn op zoek naar eh constructies waarbij iedereen zijn zijn bijdrage kan leveren en er uiteindelijk een product komt dat uiteindelijk ook nog eh voorgedragen wordt aan de verschillende fora. Gaan we niet zover zijn op het moment dat de subsidie stopt. En het zal soms abrupt kunnen zijn. Dat gebeurt wel eens dat dat dan echt klaar is en dat er niks meer geregeld is. En dan van de één op de andere dag is er geen eh is deze vaste groep er niet meer. Dus FTV is er dan niet meer als zodanig. Dus dat is waar het waar het onderwerp over gaat. Maar daar maak ik mij ook eh hard voor om te zorgen dat we nog in ieder geval genoeg energie hebben om te komen tot een eh</v>
+
+00:05:09.676 --> 00:05:17.156
+<v Michiel Trimpe>en punt drie zullen we daar eh verder over praten met z'n allen.</v>
+
+00:05:20.176 --> 00:06:05.496
+<v Michiel Trimpe>Nou, dus allereerst even de demo van de Privacy Cockpit. Eh dus wat we merkten is we we hebben een ehm een workshop met de privacy officers van ehm de rondom de migratieketen. En eh ter voorbereiding daarvoor eh dat is de workshop had als intentie eh experimenteren met policies vanuit het privacy perspectief. Eh nou ja, wat je doorheen kijken en nou ja, de privacy officers meenemen in deze ontwikkelingen. Eh maar als voorbereiding daarvoor hadden we ook een proef gedaan waarbij we eh met behulp van LLM's eh een aantal bestaande eh wetten, convenanten en andere regelingen eh hebben geanalyseerd en geconverteerd naar ODRL.</v>
+
+00:06:07.946 --> 00:06:14.076
+<v Michiel Trimpe>de wetten en convenanten die we verwerkt hebben.</v>
+
+00:06:17.156 --> 00:07:08.346
+<v Michiel Trimpe>Nou eh ik deel dit met jullie. Ehm dus er is ook eh echt een nou ja, een site waar we dingetjes op kunnen doen. Deze is wel password protected, want het is natuurlijk een LLM analyse van juridisch beleid en we willen absoluut niet de indruk wekken dat wat hier uitgekomen is enige wettelijke basis heeft. Dus vandaar dat dit heel bewust niet publiek opengezet is. Eh maar het leek ons wel goed om jullie hierin mee te nemen. Eh want het gaf wel een heel interessant perspectief voor ons. Dus het is eh ja eh disclaimer en disclaimer, LLM, niet getoetst door bronhouders, eh allerlei aannames gemarkeerd. Ja.</v>
+
+00:07:10.916 --> 00:07:16.636
+<v Michiel Trimpe>Ehm misschien kan ik al gelijk alvast laten zien. Dus dit is eh dit is de site, dus achter een login, dus als je dit probeert, kom je er niet bij.</v>
+
+00:07:20.576 --> 00:07:51.276
+<v Michiel Trimpe>misschien gelijk maar naar de view. Eh dus wat je daar ziet is we hebben dezelfde ODRL viewer die we al hadden, hebben we een eh hiërarchie toegevoegd aan de linkerkant. Eh per dataset en per bron. En bron zijn dan de wettelijke bronnen. Eh dus hier zie je bijvoorbeeld ehm nou, wat daar relevant is is eh protocol identificatie en labeling met 20 protocol elementen.</v>
+
+00:07:55.586 --> 00:07:57.586
+<v Michiel Trimpe>En dan zie je hier</v>
+
+00:08:00.446 --> 00:08:02.206
+<v Michiel Trimpe>COA taken als ik geloof ik een een eh</v>
+
+00:08:04.756 --> 00:08:12.036
+<v Michiel Trimpe>dan zie je hier dat ehm nou ja, de taken en bevoegdheden voor de COA in de BVV. Dus dat is ehm</v>
+
+00:08:14.816 --> 00:08:19.896
+<v Michiel Trimpe>de de vreem de basis informatievoorziening vreemdelingen geloof ik.</v>
+
+00:08:24.036 --> 00:08:35.036
+<v Michiel Trimpe>dat je daar netjes uit hebt geschreven, eh de COA met taak E, persoonsgegevens verifiëren, heeft toegang tot het BVV personenregister met deze gegevenselementen.</v>
+
+00:08:37.456 --> 00:08:40.496
+<v Michiel Trimpe>komt voor in Nou, en dan zie je hier de grondslag.</v>
+
+00:08:44.216 --> 00:08:44.976
+<v Michiel Trimpe>als ik het mag.</v>
+
+00:08:49.566 --> 00:08:54.286
+<v Michiel Trimpe>Nou, en dan zie je hier op basis waarvan die analyse gedaan is.</v>
+
+00:08:56.576 --> 00:09:02.356
+<v Michiel Trimpe>En het interessante is, even kijken waar</v>
+
+00:09:05.076 --> 00:09:05.636
+<v Michiel Trimpe>ik had</v>
+
+00:09:08.206 --> 00:09:11.846
+<v Michiel Trimpe>net niet gelukt. Ik zit te kijken naar eh de komt voor in</v>
+
+00:09:16.756 --> 00:09:17.436
+<v Michiel Trimpe>Ja.</v>
+
+00:09:20.396 --> 00:10:03.106
+<v Michiel Trimpe>Ja, oké, hij is nog net wel gelukt. Ehm nou, ik maak het eventjes dan toch terug naar de presentatie. Dus eh wat je daar dus ziet is dat we twee kijkrichtingen op dezelfde regels hebben. Dus dat en dat dat heel waardevol lijkt. Dus je ziet vanuit de bron, dus welke eh toegangsbeleid elementen zijn er vanuit de wet of vanuit het convenant of vanuit het besluit eh gedefinieerd. En eh één bron kan toepassen op van toepassing zijn op meerdere datasets. Eh en we zien ook vanuit eh een view vanuit de dataset waarbij je dus ook kan kijken, nou, eh we weten dat deze en deze en deze permissions van toepassing zijn op de dataset, dus je kan zien op deze dataset zijn deze permissions</v>
+
+00:10:05.136 --> 00:10:14.496
+<v Michiel Trimpe>Oh ja, wat even belangrijk is om te delen is we delen eh regels, dus dat zijn individuele permissions, prohibitions of eh duties.</v>
+
+00:10:18.766 --> 00:10:22.286
+<v Michiel Trimpe>en niet de hele policies, want dat was een te groot abstractieniveau.</v>
+
+00:10:26.406 --> 00:10:32.766
+<v Michiel Trimpe>krijg je dus interessante regels zoals politie en Kmar verstrekken politiegegevens uit politietaken en onderzoek aan IND.</v>
+
+00:10:34.986 --> 00:10:52.576
+<v Michiel Trimpe>dat is dan eh vanuit het perspectief van een dataset. Dus dan zie je het IND-dossier wordt gedeeld op basis van zowel het convenant terrorismebestrijding als het convenant politiegegevens 05b.</v>
+
+00:10:55.256 --> 00:11:01.386
+<v Michiel Trimpe>Ja, kan je ook daar naartoe doorklikken en dan kom je in de andere perspectief.</v>
+
+00:11:04.736 --> 00:11:30.156
+<v Michiel Trimpe>Maar dat is hetzelfde, maar dan vanuit een andere kant gezien. Eh ik was nog bezig met dezelfde view ook per gegevenselement. Dus dat je ook per gegevenselement kan zeggen eh dit element eh is beschikbaar vanuit die policy in die dataset en die bron. Eh dat kan op zich. De link data is er. Eh dat heb ik alleen tijdtechnisch net niet rondgekregen. Marcel.</v>
+
+00:11:32.536 --> 00:11:40.456
+<v Marcel Molenaar>Ja, even een vraagje, want hier hier staat eh eh we we delen regels, geen policies. Maar net hadden we het eh in die andere over een beleidsview</v>
+
+00:11:42.626 --> 00:11:44.106
+<v Marcel Molenaar>of eh beleidssets.</v>
+
+00:11:46.146 --> 00:11:55.626
+<v Marcel Molenaar>hoe hangt het samen die termen? Hebben we daar ergens iets van hoe hoe die Ik vind het heel moeilijk om dat te volgen. Dus dat eh even toelichting vraag je.</v>
+
+00:11:58.706 --> 00:12:01.226
+<v Michiel Trimpe>Ja, dus een een beleidsset is</v>
+
+00:12:04.066 --> 00:12:11.426
+<v Michiel Trimpe>eigenlijk ja, dus het is net in de viewer even nu voornamelijk verwarrend. Beleidsset is eigenlijk de technische naam voor een set van eh</v>
+
+00:12:13.906 --> 00:12:21.786
+<v Michiel Trimpe>de set verplichtingen, toestemmingen en verboden, dus die eh duties, permissions en prohibitions.</v>
+
+00:12:22.646 --> 00:12:22.726
+<v Marcel Molenaar>Ja.</v>
+
+00:12:23.066 --> 00:12:40.896
+<v Michiel Trimpe>Ja, maar dat is meer een een algemeen groeperings concept binnen ODRL. Dus en de eh dus wanneer je het modelleert vanuit een een wet, dan is jouw eh wet de set. Maar wanneer je het modelleert vanuit een dataset, dan zou jouw dataset de set zijn.</v>
+
+00:12:42.816 --> 00:13:07.896
+<v Marcel Molenaar>Maar ik ik ik kan me voorstellen als dat het handig kan zijn als er ergens wordt gezegd: oké, dit eh dit matcht op dat en dan kan ik me mijn mijn kop er een beetje beter op instellen zeg maar eh dat de dan is eigenlijk de vraag. Maar voor voor dit moment hoef je er niet op in te gaan hoor, want het is eh het is niet zo belangrijk, maar ik vroeg me af of of of er al zoiets was. Dat was eigenlijk de achterliggende</v>
+
+00:13:07.726 --> 00:13:22.086
+<v Michiel Trimpe>Nee, het is wel een goede kadering. Dit is natuurlijk ook nog een eh een recent experiment. Ja, maar het is wel eh wat het ons voornamelijk bracht is het inzicht dat je dat het heel waardevol lijkt om individuele permissions of ook duties, obligations</v>
+
+00:13:24.826 --> 00:13:33.368
+<v Michiel Trimpe>dus uniek identificeerbaar te maken, zodat je ze vanuit verschillende perspectieven kan zien. Dus als je hebt</v>
+
+00:13:30.106 --> 00:13:32.906
+<v Marcel Molenaar>Ja, dat is heel mooi. Dat is prachtig.</v>
+
+00:13:33.368 --> 00:13:51.624
+<v Michiel Trimpe>Je hebt die die regels, dus je kan je zeggen granulariteit nu. Ja. En die regels die kun je enerzijds groeperen richting uit welke wet of regeling je ze getrokken hebt. En aan de andere kant kan je ze bundelen op op op welke dataset ze van toepassing zijn.</v>
+
+00:13:50.496 --> 00:13:50.976
+<v Marcel Molenaar>Ja.</v>
+
+00:13:51.624 --> 00:13:59.666
+<v Michiel Trimpe>Je hebt een een soort kleine granulariteit en die kan je in twee richtingen kan je die bundelen. Zo begrijp ik het ook.</v>
+
+00:14:00.496 --> 00:14:17.616
+<v Marcel Molenaar>Ja, maar dat dat klinkt inderdaad heel mooi. Ik ik ik vraag me af, want eh op een gegeven moment wil ik het misschien bij het UWV ook gaan uitleggen en dan heb ik misschien wel behoefte aan wat eh ondersteuning daarbij van in een eh hoe het misschien past. Dus dat dat is meer de vraag, maar hartstikke mooi verder. Dank je.</v>
+
+00:14:18.886 --> 00:14:26.367
+<v Michiel Trimpe>In feite is een policy ook zo'n vorm van bundeling, toch? Ja, zeker. Maar dat is dan een bundeling die je die je waarschijnlijk aan de dataset kant eerder toepast.</v>
+
+00:14:22.706 --> 00:14:23.426
+<v Marcel Molenaar>Ja.</v>
+
+00:14:26.367 --> 00:14:26.766
+<v Michiel Trimpe>Ja.</v>
+
+00:14:26.996 --> 00:14:43.596
+<v Marcel Molenaar>Ja, maar ik ik denk bij policy gelijk ook aan beleid, weet je wel? Wat we hebben een Nederlandse term en we hebben een Engelse term en de vraag is: is dat terecht of niet? Ik denk het niet in dit geval. En maar dan is er weer de hè, maar wat is er dan wel? Dus dat dat is eigenlijk de achterliggende vraag eh van</v>
+
+00:14:45.296 --> 00:15:08.266
+<v Michiel Trimpe>beleidsset, maar technisch gezien conform ODRL modellering zijn dit regelsets. Ja, rule sets zou ik ook denken, ja. Inderdaad. En hier staat ook alleen set, niet beleidsset. Ehm. Dus en eh in de eerste view was het logisch om beleidsset te noemen omdat het al bijna altijd overeen één op één overeen kwam met beleid, maar het zijn rule sets.</v>
+
+00:15:09.466 --> 00:15:44.576
+<v Marcel Molenaar>Ja. Ja. Maar maar goed, dan dan dan blijven we kijken we bij ons eh bij binnen CISO waar ik eerst zat eh bij bij UWV, daar hadden we natuurlijk altijd over beleid. Dus ja, ik wil het eigenlijk dan ook weer, ik vind dit namelijk een hartstikke mooi concept hè. Daar dus ik wil eigenlijk kijken van hoe hoe kan ik anderen daarin meenemen. Dus vandaar dat eh misschien dat er wat aandacht kan worden misschien kan het in een schema worden weergegeven hoe hoe ze samenhangen ofzo. Dan dan kan ik daar misschien iets mee. Maar eh nou ja, het is meer een hulpvraag eh voor de rest, ik vind ik vind het prachtig dit, dus eh ja.</v>
+
+00:15:45.636 --> 00:16:04.906
+<v Michiel Trimpe>Ja. Ja. En ik denk dat DCAT-AP-NL is denk ik ultiem als het ware het middel, het vehikel om het om dit te positioneren, de semantiek hiervan eh eh te duiden. Ja, ja, het voorstel voor je net bij datasets zou zijn om dit op DCAT datasets dan te baseren.</v>
+
+00:16:06.976 --> 00:16:19.120
+<v Michiel Trimpe>eh het vehikel voor Sorry, eh eh ODRL-AP-NL. Ja, ODRL-AP-NL zou dus een vehikel kunnen zijn om om die projectie te doen, hè. Dus hoe hoe noem je dan die dingen? En en</v>
+
+00:16:18.886 --> 00:16:18.966
+<v Marcel Molenaar>Ja.</v>
+
+00:16:19.120 --> 00:16:24.456
+<v Michiel Trimpe>in onze wet- en regelgeving, wat is dan wat ten opzichte van ODRL?</v>
+
+00:16:26.076 --> 00:16:28.076
+<v Marcel Molenaar>Ja. Hartstikke mooi.</v>
+
+00:16:27.986 --> 00:18:05.936
+<v Michiel Trimpe>Inderdaad. Ja, want je ziet ook wel en dan komen we straks ook bij waar we gekomen zijn met ODRL-AP-NL ehm met eh de detailniveaus bijvoorbeeld. Dus dit is ehm nog een hoog detailniveau. Dus dit gaat over de beleidsregels en de beleids of de de informatiesets. En vaak zelfs de hele informatieset en niet niet eens uitgespecificeerd welk element. Dus het het persoonsregister staat er vaak. En niet dit en dat en dat binnen het persoonsregister. Ik weet dat binnen de migratieketen bij de IND zijn er ook een hoop gegevensleveringsovereenkomsten, maar die waren niet publiek beschikbaar. Dus die hebben we hier niet kunnen analyseren. Eh maar in een ideale wereld kan je dit ook nog verder uit gaan breiden en verder af gaan pellen. Dus dat je hieronder ook individuele gegevensleveringsovereenkomsten krijgt van hoe is deze high level permission echt uitgewerkt in overeenkomst. En dan nog lager, zoals het applicatieniveau, hoe is dit in de systemen uitgewerkt? Welke calls, welke En dan kan me ook voorstellen dat bijvoorbeeld hè, dit is dan specifiek gebruik over dan de hele dataset. Dat dat is een vorm van policy waar je dus ook op toetst. Maar je hebt ook de AVG/GDPR nog, die bijvoorbeeld eh de dataminimalisatie verordent. En daar kan dan weer die kan dan als het ware die die fijnmazigheid weer afdwingen. Ja. Ja, en zo'n GDPR permission eh duty, zou dat bijvoorbeeld dan zijn, verplichting, zou ook eh uniek identificeerbaar kunnen zijn, dus dat je die ook in de verschillende beleidssets dan delen.</v>
+
+00:18:06.626 --> 00:18:07.066
+<v @1>Ja.</v>
+
+00:18:07.786 --> 00:18:16.426
+<v Michiel Trimpe>En dat raakt dan ook wel weer aan bijvoorbeeld ehm eh ehm hoe heet het? Ehm</v>
+
+00:18:20.356 --> 00:18:31.176
+<v Michiel Trimpe>eh het het register LDV. Logboek dataverwerking. verwerkingsactiviteiten. verwerkingsactiviteitenregister. Hm hm. Want dat zijn waarschijnlijk diezelfde duties dan.</v>
+
+00:18:33.676 --> 00:18:49.696
+<v Michiel Trimpe>Nee, duty is vaak wat algemener. Dus je ziet ehm Ze hebben in ieder geval een link met elkaar. Want logboek dataverwerking verwijst naar een verwerkingsoort. En die verwerkingsoort die moet je weer verantwoorden.</v>
+
+00:18:52.736 --> 00:19:02.382
+<v @1>Ja, ik ik ik ik verwacht wel een generaliteitsverschil tussen beide dingen. Hè, want het heet volgens mij heet het ding register voor verwerkingsactiviteiten. Hè, en dat zit dus op activiteitniveau. En en en volgens mij hebben we het hier net gezegd dat het op een hoger niveau zit.</v>
+
+00:19:02.086 --> 00:19:02.446
+<v Michiel Trimpe>Ja.</v>
+
+00:19:02.382 --> 00:19:07.096
+<v @1>Ja, maar er is een ze hebben dus een een relatie ten opzichte van elkaar.</v>
+
+00:19:07.616 --> 00:19:14.266
+<v Michiel Trimpe>Ja ja. Zo'n activiteit in het verwerkingsregister is altijd ten dienste van dan iets wat op hoger niveau ook gedefinieerd is.</v>
+
+00:19:11.026 --> 00:19:12.226
+<v @1>Ja ja.</v>
+
+00:19:14.266 --> 00:19:18.066
+<v Michiel Trimpe>Ja. Maar ja, ze hebben we hebben</v>
+
+00:19:18.416 --> 00:19:25.656
+<v @1>zijn die dingen ook met elkaar in lijn of of of hopen we dat die met elkaar in lijn zijn? Ja.</v>
+
+00:19:26.226 --> 00:19:36.146
+<v Michiel Trimpe>Nou, dit is dus wel ehm dus ik ben hier ook mee bezig geweest en ehm zelfs met RLM analyse moet je net ook echt wel kijken, hé, waar zit nou</v>
+
+00:19:38.696 --> 00:19:50.176
+<v Michiel Trimpe>Dus je merkt ook dat je dan sommige dingen gaat identificeren en dat je soms zegt ja, dit lijkt wel heel erg op elkaar, maar het is niet hetzelfde. En dan kan je bijvoorbeeld gewoon eh wat is het?</v>
+
+00:19:52.706 --> 00:20:37.266
+<v Michiel Trimpe>exact match of scos eh almost not exact match. Er is een andere variant, ik weet niet uit mijn hoofd. Ja. Eh maar dan kan je die opnemen. En wat je dan ook ziet, dan krijg je wel wat complexere analyses. Maar die had ik dus net niet klaar gekregen of eh rond gekregen. Omdat je wel ook kan zien eh op basis van dit concept, welke mogelijke matches zijn er. Dus neem ook de scos indirect matches mee en ongeveer gelijk aan kan je dat soort dingen kan je krijgen, ja. Precies. Dus dan kan je wel met behulp van link data precies al dit soort nuances weer gaan geven. Eh en die eh die zijn dan minder automatisch querybaar of visualiseerbaar in de UI, maar wel analyseerbaar. Dat ook heel waardevol is.</v>
+
+00:20:39.826 --> 00:20:57.906
+<v Michiel Trimpe>precies het inzicht dat wij dus kregen toen we eh ja, meerdere perspectieven probeerden te tonen. Dus dat eh het link data aspect en het delen van dit soort verbindingen en het leggen van dit soort verbindingen heel waardevol lijkt voor breed inzicht in toegangsbeleid krijgen.</v>
+
+00:21:00.676 --> 00:21:30.506
+<v Michiel Trimpe>Ja. Zijn wij hier zeker ook eh ja, dus ook de de privacy officers waren hier ook ja, blij verrast mee. Ja, en als je dan vervolgens ook weer dieper de relaties kan leggen tot in wat er daadwerkelijk technisch gebeurt. Ja. Dan eh dat is de heilige graal zeg maar. Inderdaad. Ja, nou dat kunnen we dan dus wel, maar misschien is dat dan een goede om terug te gaan naar de slides.</v>
+
+00:21:37.836 --> 00:21:42.036
+<v Michiel Trimpe>eigenlijk jullie allemaal net al doorheen heb genomen.</v>
+
+00:21:47.146 --> 00:21:52.266
+<v Michiel Trimpe>dat is deze sectie. Zijn hier nog mensen die hier iets over willen vragen of zeggen?</v>
+
+00:21:55.226 --> 00:22:00.586
+<v Michiel Trimpe>Nou, en dan zijn we inderdaad ehm bezig geweest met de ODRL-AP-NL schrijversgroep.</v>
+
+00:22:03.456 --> 00:23:18.976
+<v Michiel Trimpe>ik wil ik weet dat ik nu alvast wat uit wil leggen wat ik eigenlijk later heb staan. Ehm dus allereerst dus die schrijversgroep. Eh daar is nu Niels Hofman aangehaakt van Geonovum. Dus de beheerder van DCAT-AP-NL. Ehm nou, Wessel Schoo Meijer vanuit Logius, eh Rens vanuit ik zelf BZK, is een project. Nou en ook nog eh Mark, eh Hans van eh Building Bits. Eh en we zijn nu de diepte in het gaan daar. En allereerst merk ik dat daar nu een hele productieve samenwerking is ontstaan. Ehm ik doe alvast frustrerend met het aflopen van het project. Yes. Inderdaad. Ik had eh ik doe het ik doe het gewoon even mondeling. Deze slides komen later ook nog terug. Eh maar je merkt inderdaad dat ehm onze werkgroep is begonnen weer vanuit de IAM-kant met AuthZ en authorization decision log. En ik inderdaad dit jaar waren we het ODRL aan het introduceren en dat nou, werd op zich wel interessant ervaren, maar niet heel erg actief op gepakt. En inderdaad op een gegeven moment midden het jaar hebben we gezegd: we gaan om en om switchen, dus echt dedicated ODRL meetings. En voornamelijk uiteindelijk is er een update gegaan naar platform Link data. En je merkte dat dat echt de juiste mensen heeft binnengebracht en dat je ja, onder de aandacht heeft gebracht.</v>
+
+00:23:22.216 --> 00:23:52.336
+<v Michiel Trimpe>nu zijn we dus echt lekker bezig. Maar inderdaad, frustrerend richting het einde van het jaar. En inhoudelijk kan ik dan wel eventjes meenemen. Dus we zijn ehm naar eh scope en weg gekeken. Ik had trouwens realiseerde me dat deze site was de bedoeling om die openbaar te hebben de hele tijd al, maar die was eh privé blijkbaar. Dus nu vanaf nu kan als het goed is iedereen erbij.</v>
+
+00:23:55.396 --> 00:24:02.416
+<v Michiel Trimpe>wel dat hij niet succesvol gepusht is, dus ik ga even de lokale versie delen.</v>
+
+00:24:04.796 --> 00:24:05.716
+<v Michiel Trimpe>delen.</v>
+
+00:24:08.796 --> 00:24:48.106
+<v Michiel Trimpe>samen gesteld met zijn of opgesteld met zijn allen. Eh het doel is eh geworden dat ODRL een gestandaardiseerde, machine-leesbare taal biedt voor het eenduidig beschrijven van rechten, beperkingen en verplichtingen met betrekking tot digitale content, gegevens en services. Eh oh nee, dit is ODRL zelf. Ehm digitale content, gegevens en services. En ODRL-AP-NL definieert een applicatieprofiel op ODRL waarmee gegevensaanbieders en afnemers toegangsbeleid voor gegevensverwerkingen bij het uitvoeren van overheidstaken en het werken aan maatschappelijke opgaven eenduidig kunnen omschrijven en beschikbaar maken.</v>
+
+00:24:50.696 --> 00:24:56.176
+<v Michiel Trimpe>Dat komt ook terug in de scope. Eh maar hier zijn wel</v>
+
+00:24:58.616 --> 00:25:24.546
+<v Michiel Trimpe>Nou, dit was wel een een groot discussiepunt waar we echt even over gezeten hebben, die ik ook nog langs jullie wil halen. Dus we beperken ons in deze bij dus het toegangsbeleid voor gegevensverwerkingen. Wel gegevensverwerking in de brede betekenis van de AVG. En overheidstaken, dus niet alleen operationele overheidstaken, maar ook de bredere overheidstaken zoals eh nou, onderzoek voor maatschappelijke opgaven en dergelijke.</v>
+
+00:25:30.576 --> 00:25:38.026
+<v Michiel Trimpe>Ja, wat je nog zou kunnen doen, wij worstelen er ook mee vanuit FDS hè, eh van ehm waar is het FDS nou voor?</v>
+
+00:25:40.266 --> 00:26:02.976
+<v Michiel Trimpe>zoals ik het juridisch begrepen heb, heb je daar wettelijke taken. Wettelijke taken worden toebedeeld aan eh aan overheden. En je hebt wettelijke plichten. Dat is aan private organisaties. En dat kunnen ook maatschappelijke, hè, dus het hele onderwijsveld is, dat zijn private organisaties, zijn geen wettelijke taken, zijn allemaal plichten die daar opgelegd worden. Dus één van de</v>
+
+00:26:06.616 --> 00:26:29.436
+<v Michiel Trimpe>ehm dingen die wij gebruiken om dat wat ehm meer fluïde te maken, dat is enerzijds een voordeel, want dan kan je dat soort ehm eh aspecten ook meenemen, is door niet te spreken van wettelijke taken of overheidstaken, maar van publieke taken. Want dat dat is wat minder hard omlijnd en dan kan je ook allerhande maatschappelijke opgaven daaronder vatten. Dus</v>
+
+00:26:31.816 --> 00:26:44.986
+<v Michiel Trimpe>daarmee creëer je expres een fluïde grens. Want eh waar houdt het op dan, hè? Eh dat het voor maatschappelijk belang is. Dus dat maar maak je dan expliciet fluïde.</v>
+
+00:26:49.086 --> 00:26:59.926
+<v Michiel Trimpe>is een afweging. Want de maatschappelijke opgave is natuurlijk hè, is de supermarkt die voor voedselvoorziening zorgt, is dat ook een voor maatschappelijke doeleinden, hè? Het op de drinkwaterbedrijven die drinkwater verzorgen of</v>
+
+00:27:02.366 --> 00:27:05.726
+<v Michiel Trimpe>de bedrijven die wegen aanleggen voor eh ja.</v>
+
+00:27:09.256 --> 00:27:24.666
+<v Michiel Trimpe>Wat vinden wij hiervan? Omdat we naar publieke, waar publieke taken is ergens ongeveer hetzelfde als overheidstaken plus maatschappelijke opgaven, maar anders verwoord. Ja. Ehm, is misschien net beter, maar is eh klinkt dat wel als een redelijke scope?</v>
+
+00:27:27.646 --> 00:27:31.263
+<v Rens Kievit>Ja, plus als als dat is als dat de terminologie is die het FDS gebruikt, dan is het prima om dat gewoon te kopiëren, denk ik toch?</v>
+
+00:27:27.666 --> 00:27:27.946
+<v Michiel Trimpe>Ja.</v>
+
+00:27:31.263 --> 00:27:36.286
+<v Rens Kievit>Omdat we binnen het FDS voornamelijk vallen.</v>
+
+00:27:37.046 --> 00:27:43.446
+<v Michiel Trimpe>Ja, en dat in binnen FDS binnen FDS zijn zijn we daar een beetje expres nog wat</v>
+
+00:27:38.006 --> 00:27:38.406
+<v Rens Kievit>Ja.</v>
+
+00:27:44.866 --> 00:27:47.226
+<v Michiel Trimpe>omdat dat gewoon nog niet</v>
+
+00:27:46.066 --> 00:27:46.146
+<v Rens Kievit>Ja.</v>
+
+00:27:49.046 --> 00:27:49.366
+<v Rens Kievit>Ja.</v>
+
+00:27:49.146 --> 00:27:52.146
+<v Michiel Trimpe>de piketpaaltjes zijn daar nog niet geslagen, om het zo maar te zeggen.</v>
+
+00:27:54.876 --> 00:28:03.876
+<v @1>Ja, dit zit ik ik ik kan heel goed leven met deze formulering, maar ik dit zijn wel over het algemeen de dingen waar ik met juridische mensen discussie over heb. Over de woorden die ik hier kies. Dus eh</v>
+
+00:28:06.556 --> 00:28:08.796
+<v Michiel Trimpe>Hebben wij ook die discussies.</v>
+
+00:28:08.386 --> 00:28:14.866
+<v @1>Ja, precies. Dus dus de vraag van Michel is moet je moet je die niet aan ons stellen, maar aan aan juristen denk ik van eh mag ik mag ik dat zo formuleren?</v>
+
+00:28:19.896 --> 00:28:47.946
+<v Michiel Trimpe>Ik denk dat we dan in ieder geval dat wij dit op zich als een prima scope vinden hier in de werkgroep. Geen bezwaar tegen. En die kan later alsnog komen, maar dat komt later dan. Eh wat wat belangrijk is, ja, we zijn dus ook een applicatieprofiel en geen domeinprofiel in de zin van ODRL profiles, dus dat zijn er meer. Dus daarmee definieer je je domeinoperands en dergelijke en dat zijn we dus niet. Ehm, we bevatten eisen en aanbevelingen voor het gebruik van ODRL binnen deze</v>
+
+00:28:52.126 --> 00:30:21.736
+<v Michiel Trimpe>patronen in toegangsbeleid die overheidsbreed voorkomen. Dus dat wordt dan ook een publieke taak. Eh maar hier valt ook wat jij net noemde onder van hoe relateer je het dan aan wetten en dat soort zaken. Relatie met andere modellen, aanbevelingen en eisen voor domeinprofielen. En de buitenscope is dan interessanter. Ja, domeinprofielen zelf natuurlijk buitenscope. Inhoudelijk beleid buitenscope. En deze zijn dan wel wat nou ja, explicieter. Ehm dus waar we langs kwamen is dus ehm je hebt ook de core criterion vocabulary. En dat zijn ook eigenlijk beleidssamenvattingen. Maar dan voor bijvoorbeeld eh voor overheidsvoorzieningen, zoals bijvoorbeeld WMO. Ehm ik heb dit dit voorbeeld nog uit een een nieuwere versie waar dit voorbeeld eruit is en waar het naar die core criteria verwijst. Maar dat zien we als expliciet niet iets van ODRL, want het is geen gegevensverwerking. Idem bijvoorbeeld eh toegang tot fysieke objecten. Dus het fysiek toegangsbeleid, ook out of scope. Maar ook bijvoorbeeld datakwaliteit. Dus de het beleid voor dus de dus dan zou je buitenscope behouden dat je beleid hebt op eh te handhaven kwaliteitsnormen.</v>
+
+00:30:26.416 --> 00:30:28.296
+<v Michiel Trimpe>Klinkt dit redelijk voor iedereen?</v>
+
+00:30:31.666 --> 00:30:47.009
+<v Marcel Molenaar>Ik ik vraag me vooral af eh zeg maar wat de reden is om sommige dingen wel te doen of andere en andere weer niet. Eh is het gewoon omdat het teveel wordt voor onze groep om dat nog te doen? Want ik zou ik kan me voorstellen het uitdrukken van al die dingen</v>
+
+00:30:45.456 --> 00:30:45.616
+<v Michiel Trimpe>Ja.</v>
+
+00:30:47.009 --> 00:31:05.366
+<v Marcel Molenaar>dat past er best wel bij. Bijvoorbeeld ja, eh bij UWV hebben we een kaartje om nou, overal in de overheid, kaartje om naar binnen te komen. Nou, dat is gewoon fysieke toegang tot fysieke objecten. Eh wat is de reden om dat er niet in vast te willen leggen? Dat is eh</v>
+
+00:31:08.816 --> 00:31:19.536
+<v Marcel Molenaar>eh en mij maakt het niet uit wat erin zit of niet, want ik heb er geen sterke mening over, maar ik kan niet helemaal volgen wat de onderliggende reden is waarom dingen wel of niet binnen scope zijn. Dat is de eigenlijk de vraag.</v>
+
+00:31:20.986 --> 00:31:55.493
+<v Michiel Trimpe>Ik ik zou vooral denken dat je geen tijd besteedt of wat dat wat hetgene wat je bedenkt ook daar goed toepasbaar is. Ik ik herken het bijvoorbeeld ook aan aan DCAT en daar zit bijvoorbeeld de datadienst in en dat eh dat beschrijft een API. En je hebt natuurlijk meer API's, meer soorten API's dan diegene die ehm eh die datadiensten, hè, je hebt ook gewone diensten die eh die tot wijzigingen leiden ofzo. die niet als datadienst gezien wordt. Maar dan</v>
+
+00:31:51.156 --> 00:31:51.516
+<v Marcel Molenaar>Ja.</v>
+
+00:31:55.493 --> 00:32:03.726
+<v Michiel Trimpe>dat kan je daar ook voor toepassen. Alleen daar gaan we ons niet over druk over maken om te kijken of dat nou goed past of niet. En ik denk</v>
+
+00:32:02.616 --> 00:32:30.206
+<v Marcel Molenaar>Oké, dus dus dan is het de scope van van hoe hoe wij er hierover praten. En daar kan ik eh goed mee leven. Maar dan snap ik even wat de overweging is. Dankjewel. Maar en het betekent dus ook als we dat later dan verder willen doen, dan wordt het in principe een andere groep die dat gaat doen of we we gaan het eh dit eh dit deze groep de de scope van uitbreiden. Dat kan dan ook. En eh oké, nou, helemaal duidelijk. Dank je. Dan eh is het allemaal goed.</v>
+
+00:32:33.276 --> 00:32:57.276
+<v Michiel Trimpe>Ja, want hetzelfde ik want ik twijfelde even met die DKV daarnet. Maar ik kan me ook voorstellen dat we op een gegeven moment een DKV APNL hebben en dat je dan juist zegt: oké, hè, beleid op het gebied van gegevenskwaliteit, dat doen we juist in zo'n DCAT DKV APNL als we die op enig moment hebben en niet hierin. Ja. Inderdaad. DKV noem ik expliciet ook als voorbeeld omdat zij eh zij ODRL gebruiken voor het data kwaliteitsbeleid.</v>
+
+00:32:59.816 --> 00:33:14.126
+<v Michiel Trimpe>Ehm maar inderdaad voor ons was het voornamelijk van wat wat is nu een natuurlijke scope? En ik zeg net al die gegevensverwerkingen hebben we tot nu toe als de belangrijkste scopebeperking gedaan.</v>
+
+00:33:16.136 --> 00:34:30.856
+<v Michiel Trimpe>items als dus eh beleid op verschillende niveaus is heel anders en moet ook anders geïnterpreteerd worden. Eh en dat daar was besloten dat we dat uit wilden schrijven. Ehm bij het uitschrijven leek het ons eigenlijk alsof beleid of het detailniveau ook echt heel erg veel te maken heeft met de asset die je ontsluit. Dus dat het toegangsbeleid anders is wanneer je toegangsbeleid omschrijft voor een hele dataset of toegangsbeleid tot het eh informatiemodel, dus welke zeg maar link data definities van informatieelementen. Of toegangsbeleid tot eh een fysieke API met fysieke JSON velden eh en echt het applicatieniveau. En oorspronkelijk hadden we hier ook nog het niveau stelsel. En die is voornamelijk interessant. Eh want dat lijkt op zich logisch, dus je hebt ook een soort toegangsbeleid tot het federatief datastelsel. Zeker. Echter is dat geen gegevensverwerking. Nee. Dus dat is eentje waar we mee zaten of hebben geworsteld met z'n allen. Ehm is dat dan nog in scope? Ja, ons het het doel van de stelsel is gegevensverwerking. Maar goed, eh dus het is op een heel hoog niveau is het ook een toegangsverlening tot gegevens, alleen ja.</v>
+
+00:34:33.206 --> 00:34:44.526
+<v Michiel Trimpe>Ik snap dat je En ik ik denk dat het goed is dat het ehm herkennen van die niveaus onderdeel is van eh ehm</v>
+
+00:34:47.546 --> 00:34:50.346
+<v Michiel Trimpe>van die DKTPNL.</v>
+
+00:34:53.936 --> 00:35:03.376
+<v Michiel Trimpe>En ik kan ermee leven dat je dan zegt van oké, dat is ook een niveau, maar daar gaan we hier nu niet op in. Ja. Ja.</v>
+
+00:35:02.106 --> 00:35:02.546
+<v @1>Ja.</v>
+
+00:35:03.376 --> 00:35:21.686
+<v Michiel Trimpe>Ons voorstel was inderdaad om eh dat niveau te benoemen eh en aan te geven dat we dat dat je dat dan in de praktijk modelleert als ehm zeg maar de duties of obligations, een set van duties en obligations die je kan importeren en gebruiken in je dataset.</v>
+
+00:35:22.416 --> 00:35:22.696
+<v @1>Ja.</v>
+
+00:35:22.766 --> 00:36:04.406
+<v Michiel Trimpe>Dus de dataset kan ontsloten worden op basis van duties, restrictions en obligations. Eh dus de set van duties, obligations en permissions van het FDS. Ja, want één van de dingen die we met FDS bijvoorbeeld ook voor ons zien is dat er een policy is die aangeeft dat als jij ergens een uitwisseling doet, dat beide uitwisselende partijen ook deelnemer zijn van het FDS. Dat is typisch een policy die op het uitwisselingsniveau zit. Maar we hebben natuurlijk ook een policy, hè, je kan als een policy definiëren aan welke criteria jij je moet voldoen om deelnemer te worden van het FDS. En die benoem je dan wel dat dat bestaat, maar daar ga je dan verder niet op in. Ja. En dat kan ik me leven.</v>
+
+00:36:06.546 --> 00:36:11.466
+<v Michiel Trimpe>Oké. Nou, dat was dan eh de de conclusie voor de eh toegangsniveaus.</v>
+
+00:36:14.616 --> 00:36:22.696
+<v Michiel Trimpe>Ehm we hadden oorspronkelijk ook nog zeg maar het eh de de de toegang tot een deelname aan in het beleid. Ehm en die</v>
+
+00:36:24.936 --> 00:36:27.856
+<v Michiel Trimpe>eigenlijk uithalen en</v>
+
+00:36:29.926 --> 00:36:31.366
+<v Michiel Trimpe>Ja, ik kan beter gelijk naar</v>
+
+00:36:37.626 --> 00:38:28.316
+<v Michiel Trimpe>werkt wel eh tot de tot de schrijversgroep beperkt zal worden, kan worden. Maar ik neem jullie nog eventjes mee. Ja, dus we zijn bijvoorbeeld ook aan het kijken naar de de relatie tussen een een aanbod, eh een verzoek en een overeenkomst. Dus ODRL kent offer, request en agreement. En dan zien we dus bijvoorbeeld dat eh zeg maar het aanbod vaak een soort stelselaanbod is. Dus als eh BRP hebben wij een aanbod voor de basisregistratie personen. En iedereen die een publieke taak vervult of ik weet niet wat hun definitie is, eh mits zij aan deze vereisten doen voldoen, kunnen toegang krijgen. En dan heb je eh autorisatieverzoeken in de BRP. En stelden wij dan voor om dat met requests te modelleren in ODRL. Hier merk je dat de ervaring heel goed is van de teamleden, want eh we werd goed gechallenged door bijvoorbeeld Rens van: hé, past dit wel binnen de ODRL definitie? Want die is misschien subtiel anders. Eh maar je hebt in ieder geval ook agreement en dat lijkt dan heel erg overeen te komen met eh zeg maar bijvoorbeeld gegevensleveringsovereenkomsten en dat is dus echt tussen twee partijen. Eh en dat zien we dus niet eh als niveaus van toegangsbeleid, maar een andere as. Dus meer de levensduur en de levensloop van toegangsbeleid. Ja, je ziet bij de BRP overigens ook die dat maatschappelijk belang terugkomen hè, want je hebt ook een bijvoorbeeld een autorisatie voor de SILA, dat is gewoon een private organisatie. Je hebt ook eh autorisaties voor zorgverzekeraars, ook private organisaties. Dus dan dan zit je al niet meer in die wettelijke takenhoek voor overheden, dan zit je ook echt in die het maatschappelijk belanghoek zeg maar. Ja.</v>
+
+00:38:31.116 --> 00:38:33.476
+<v Michiel Trimpe>Even kijken of zij er een bruikbare definitie voor hebben.</v>
+
+00:38:35.756 --> 00:38:39.396
+<v Michiel Trimpe>dat is in ieder geval het andere aspect dat we aan het uitwerken zijn.</v>
+
+00:38:42.996 --> 00:38:58.836
+<v Michiel Trimpe>Ja, nou dan komen we ook link data keuzes van eh gebruiken we daar prof was derived from van, dus een algemene relatie identifier. Of definiëren we onze eigen relaties tussen die requests, offers en agreements, want dat is niet iets wat ODRL zelf heeft.</v>
+
+00:39:02.686 --> 00:39:31.126
+<v Michiel Trimpe>Ja, ja, deze zouden deze zouden ook gespecialiseerd kunnen zijn. Nou, volgens mij was de feedback voor prof was derived from dat het een beetje een een catch all is van die niet helemaal 100% zuiver is. die breder is, dan kan het. Als die Nee, juist specifieker. als die net niet het Hè, als als het een zo eentje is zeg maar, dat ze deels disjunct is, dan hoort past het niet.</v>
+
+00:39:33.166 --> 00:39:41.286
+<v Michiel Trimpe>En verder hebben we dus eh dus toets tegen technisch beleid. Dus we hebben uitgewerkt hoe je met een eh conforms to policy operator</v>
+
+00:39:43.336 --> 00:39:45.256
+<v Michiel Trimpe>en technisch toegangsbeleid kan koppelen.</v>
+
+00:39:48.016 --> 00:40:13.776
+<v Michiel Trimpe>Dus dit is wat wij tot nu toe uitgewerkt hebben met de werkgroep. Oh ja, en ik heb ook, die heb ik trouwens nog niet eens met de schrijverswerkgroep voorgelegd. We hadden ook de visualization note opgezet. En maar het is niet gegarandeerd dat die of tenminste, ja, zeker nu niet gegarandeerd hoe de toekomst is, is niet gegarandeerd dat die internationaal ook landt. Dus is het voorstel om die eh items daarvan, dus eh labelen met Nederlandse teksten, om dat ook in ODRL APNL op te nemen.</v>
+
+00:40:17.156 --> 00:40:25.516
+<v Michiel Trimpe>En dat betekent dus ook dat je een ontologie maakt, want als je zelf nog eh dingen definieert, dan hoort daar ja, daar moet gewoon een ontologie bij. Ja.</v>
+
+00:40:27.556 --> 00:40:39.126
+<v Michiel Trimpe>Ja, we gaan dus sowieso in dat een ontologie doen. Ik moet ik denk ik noem hem nu APNL, waarschijnlijk beter ODRL APNL. Eh maar voor deze AuthZEN termen zullen we sowieso een ontologie nodig hebben. Ja.</v>
+
+00:40:41.906 --> 00:40:44.386
+<v Michiel Trimpe>Zijn hier nog vragen over?</v>
+
+00:40:51.476 --> 00:40:59.046
+<v Michiel Trimpe>Nou, dat is dan een mooi bruggetje naar hoe nu verder. Eh want op zich, zeg maar vanuit eh de de FTV hoed</v>
+
+00:41:01.416 --> 00:41:36.526
+<v Michiel Trimpe>Dit is wat ik eh al eerder besproken heb. Ja, is eigenlijk de laatste slide. Dus vanuit de FTV is eigenlijk twee routes die we kunnen nemen. Ehm de eerste route is, ja, een beetje flauw wat we net hier eigenlijk besproken hebben, is ergens de kern, de harde kern van de FTV boodschap. Eh AuthZEN, laten we dat koppelen via ODRL, eh toegangsbeleid erop. Ehm dit is de scope. En je zou kunnen zeggen: jongens, we gaan dit afhechten.</v>
+
+00:41:39.046 --> 00:41:45.596
+<v Michiel Trimpe>Nou, eh hoe ik het introduceer zou ik dat zonde vinden.</v>
+
+00:41:47.886 --> 00:42:02.176
+<v Michiel Trimpe>we kunnen ook kijken. We zien hier een bredere behoefte voor ODRL. We zijn hele mooie dingen aan het doen. We zijn het verder aan het uitschrijven. We zien die privacy, je ziet heel veel relaties. Eh er is nu een werkgroep die goed lijkt te functioneren.</v>
+
+00:42:05.946 --> 00:42:09.386
+<v Michiel Trimpe>kunnen we dit volgend jaar toch ergens laten voltooien.</v>
+
+00:42:12.646 --> 00:42:15.446
+<v Michiel Trimpe>enigszins leidend gevraagd op deze manier.</v>
+
+00:42:17.646 --> 00:42:21.006
+<v Michiel Trimpe>Maar als we als we kijken als werkgroep, wat wat denken we hiervan?</v>
+
+00:42:24.606 --> 00:42:37.206
+<v Michiel Trimpe>vanuit FDS gaan we dit vroeg of laat nodig hebben. Want hè, één van de van de dingen die we vanuit FDS nodig hebben is verantwoorde toegangsverlening. En dan hebben we dit inzichtelijk nodig. Anders gaan we dat nooit rondbreien.</v>
+
+00:42:40.456 --> 00:43:06.486
+<v Michiel Trimpe>de de de hiccup is dat er dus nu wellicht een eh een soort van gat ontstaat, discontinuïteit is om dit op te pakken. Ehm en wat dan wel zinvol is is dat we dat nu geleerd wat we nu geleerd hebben, dat dat soort van achtergelaten wordt om weer op te pakken. Hopelijk gewoon direct volgend jaar, maar ja, als dat niet lukt, misschien een jaar later, maar wel dat we daar een keer mee door kunnen en niet dit kwijtraken.</v>
+
+00:43:08.706 --> 00:43:09.066
+<v Michiel Trimpe>Ja.</v>
+
+00:43:11.426 --> 00:43:31.786
+<v Michiel Trimpe>En voor jullie focus is de de eenvoudige variant is dan zeg maar te basic eigenlijk. Dus dat moet je dan Ja, kijk, om die die verantwoordingseisen in te vullen, ja, heb je die relatie met die wet- en regelgeving wat we nu allemaal bespreken. Daar gaat het om.</v>
+
+00:43:33.886 --> 00:43:36.726
+<v Michiel Trimpe>Oké, duidelijk. Rens?</v>
+
+00:43:38.346 --> 00:44:00.466
+<v Rens Kievit>Ik ben zelf ook licht gekleurd, omdat ik en in de werkgroep en in de mijn PhD erover doe. Ehm maar ja, je ziet nu dat we nu twee weken goed bezig zijn met de ODRL APNL groep. Eh dat gaat niet lukken om voor einde van het jaar af af te hebben. En het zou zonde zijn als we pas weer in 28 daarmee door kunnen gaan ofzo. Ehm dus wat mij betreft moeten we zeker doorgaan met met die diepte opzoeken eh en dat uitwerken.</v>
+
+00:44:04.156 --> 00:44:05.766
+<v Michiel Trimpe>Dankjewel.</v>
+
+00:44:07.256 --> 00:44:11.576
+<v @1>Maar goed, we hebben de vraag wat willen we, maar ik proef ook een beetje de vraag van van wat kunnen we?</v>
+
+00:44:12.446 --> 00:44:30.006
+<v Michiel Trimpe>Nou, ik denk onze rol is hier om in te te willen en eh dat onze deelnemers aan kunnen geven wat de belangen zijn. En ik denk dat zeg maar als ik dan naar ons, jullie zien hem in beeld, naar Mark kijk, dat is onze product owner, is het denk ik ook van hé, wat wat is hier mogelijk en hoe kunnen we dit vormgeven?</v>
+
+00:44:30.956 --> 00:44:31.276
+<v @1>Ja.</v>
+
+00:44:31.776 --> 00:44:37.586
+<v Michiel Trimpe>Als de werkgroep hoor ik graag vanuit jullie, dus ook ook vanuit jou Axel. Kijk hier.</v>
+
+00:44:38.216 --> 00:44:58.786
+<v @1>Ja, nou kijk kijk wat er binnen DUO nu speelt is dat we nu bezig gaan met met eh wat we nu centrale centrale data toegang eh hebben genoemd. Hè, en en vanuit dat gedachtegoed eh eh zie ik hier wel degelijk eh eh nuttige ontwikkelingen en dingen die we dan eventueel daarin kunnen brengen. Hè, dus dus voor mij betreft gaan we door, maar</v>
+
+00:45:02.126 --> 00:45:03.326
+<v Michiel Trimpe>Marcel?</v>
+
+00:45:02.656 --> 00:45:05.696
+<v @1>Nee, maar maar DUO heeft echt nog wel een heleboel stappen te zetten voordat we hier zijn.</v>
+
+00:45:06.246 --> 00:45:15.759
+<v Michiel Trimpe>Ja. Ja, ja, wat wel dus ik merk wel echt het voordeel van ODRL is juist ook die juridische basis en dat je niet de eh het technisch afgehecht eh hoeft te hebben.</v>
+
+00:45:12.136 --> 00:45:12.416
+<v @1>Ja.</v>
+
+00:45:15.759 --> 00:45:19.292
+<v Michiel Trimpe>Dus juist als je nog van ver komt, merk ik dat dit een</v>
+
+00:45:17.436 --> 00:45:17.756
+<v @1>Ja.</v>
+
+00:45:19.292 --> 00:45:22.486
+<v Michiel Trimpe>makkelijkere ingang lijkt.</v>
+
+00:45:22.686 --> 00:45:48.366
+<v @1>Ja, nou ja, ik kijk, ik merk bij ons dat we heel erg eh we doen de neiging om dingen heel snel de techniek in te schieten en dan daar een oplossing te zoeken. Hè, en en ik ben één van de dingen die ik echt constant probeer te doen is dingen terugdrukken. Nee, hè, we moeten aan de business kant eh hierover nadenken. Hè, voordat we de nou goed. Dat is een hè, dus van en dus dus dit dit helpt daarbij bij bij bij dat standpunt, maar nou ja, daar zijn we morgen nog niet.</v>
+
+00:45:50.086 --> 00:46:03.031
+<v Michiel Trimpe>En en in in mijn beeld kan je dit toepassen op bestaande applicaties zonder dat je die bestaande applicaties heel erg hoeft om te bouwen. Ja, precies. Ja. En ik denk dat dat een belangrijke waarde geeft is dat je het inzicht vergroot in ook je bestaande landschap en dat je dus niet afhankelijk bent</v>
+
+00:46:00.896 --> 00:46:01.096
+<v @1>Ja.</v>
+
+00:46:03.031 --> 00:46:14.216
+<v Michiel Trimpe>van allerhande nieuwbouw of grote renovatie van je landschap om het in te voeren.</v>
+
+00:46:15.426 --> 00:46:15.786
+<v @1>Ja.</v>
+
+00:46:18.666 --> 00:46:47.736
+<v @1>heel erg bezig geweest om die marktconsultatie inderdaad niet richting techniek te laten formuleren, maar richting gewoon de business vraag. Hè, en dat daar ben ik daar dat is de eerste dat maar dat is het niveau waar we nu zitten. Hè, dat we gewoon op op dat niveau gaan nadenken over wat zijn we hier aan het doen? En dan en dan is de conclusie misschien helemaal inderdaad dat we helemaal geen tooling nodig hebben, maar dat we eh iets dergelijks nodig hebben. dergelijke logisch vlak.</v>
+
+00:46:54.166 --> 00:46:56.606
+<v Michiel Trimpe>Marcel.</v>
+
+00:46:58.766 --> 00:48:31.256
+<v Marcel Molenaar>Ja, ik eh zeg maar ik ik kom echt vanuit de security hoek hier zit ik hierbij en ik vind ODRL in die zin heel interessant dat we natuurlijk vanuit Authzen, hé, we hebben ook nog nog regeltjes nodig en ja, het is toch wel handig dat je kan zien dat dat ergens bij hoort. Dat is ongeveer mijn interesse hierin. Wij maar binnen UWV hebben we ook mensen die echt eh echt met met met eh hoe hoe hoe heet het? met business rules management bezig zijn. En die hebben voor hun is dit waarschijnlijk veel interessanter. Dus ik ben me eigenlijk meer eigenlijk ehm eh eh ben er meer over aan het denken van hé, ehm binnen UWV hebben we heus wel behoefte denk ik om dingen aan wetten te kunnen koppelen enzo. Alleen ik ben daar niet de goede persoon voor, dus ik wil dat eigenlijk dan gaan ehm pitchen naar de mensen die daar eh mijn collega enterprise architect die daar eh zeg maar wel mee bezig is. En die vrouw ik ik ik ik zal hem in ieder geval ook deze deze video even laten zien denk ik. Maar maar misschien kan het eh kan het ja, ik vind het soms lastig om het helemaal precies te volgen, omdat het niet helemaal mijn gebied is. Dus ik ben even aan het kijken hoe hoe ik dat voor elkaar kan krijgen. Eh daarbij is het natuurlijk ook zo, we hebben eh eh een hoe hoe hoe heet het? eh ehm eh eh een nationale eh hoe heet het? digitale eh eh strategie. En ehm de de voorzitter daarvan is toevallig iemand vanuit onze onze raad van bestuur, begrijp ik. Eh ehm eh Renée Steenvoorde.</v>
+
+00:48:33.336 --> 00:49:00.059
+<v Marcel Molenaar>Eh en ik kan me voorstellen dat die daar ook wel erg dus misschien is dat ook nog een eh maar hoe ik dat dan moet doen vanuit UWV of dat dat vanuit de NDS naar voren moet worden gebracht. Dat is dan weer een vraag. Ik ben een beetje aan het kijken, hé, hoe hoe kan je hier ondersteuning eigenlijk voor voor krijgen, hè? Dus dat is meer eh de de de richting die ik eh die ik zoek dan dan echt de inhoudelijke,</v>
+
+00:48:57.526 --> 00:48:57.606
+<v Michiel Trimpe>Ja.</v>
+
+00:49:00.059 --> 00:49:05.286
+<v Marcel Molenaar>want ik weet niet of ik daar de goede persoon voor ben. Ik ben vooral geïnteresseerd dus.</v>
+
+00:49:06.396 --> 00:49:06.716
+<v @1>Ja.</v>
+
+00:49:08.966 --> 00:49:25.795
+<v Marcel Molenaar>Dat een beetje. Dus ik eh ik ik zal dat in ieder geval binnen zeg maar naar mijn collega even eh doorbrengen. Lukt het om het ook naar Renée door te brengen, dan eh eh door te schieten, kan ik ook eens daar gaan vragen misschien. Ik weet niet zeker of me dat gaat lukken op korte termijn, dus dat eh</v>
+
+00:49:25.226 --> 00:49:25.666
+<v @1>Nee.</v>
+
+00:49:25.795 --> 00:49:31.309
+<v Marcel Molenaar>Maar maar misschien is het al als jullie dan iets onder onderbouwend hebben van hé, hier kunnen ze het ook in lezen, weet je wel? Dat in</v>
+
+00:49:28.516 --> 00:49:29.596
+<v Michiel Trimpe>Ja.</v>
+
+00:49:31.309 --> 00:49:39.606
+<v Marcel Molenaar>vrij kort dan, dan is dat misschien ook weer handig. Dus nou ja, dat is even mijn eh</v>
+
+00:49:40.336 --> 00:49:45.496
+<v @1>Ja, jouw behoefte sluit een beetje aan bij mijn behoefte van van hoe hoe vertellen wij dit verhaal in onze organisatie?</v>
+
+00:49:46.816 --> 00:49:47.216
+<v Michiel Trimpe>Ja.</v>
+
+00:49:47.096 --> 00:49:50.056
+<v @1>op op op de tafel waar het waar het eigenlijk zou horen.</v>
+
+00:49:51.016 --> 00:49:51.456
+<v Marcel Molenaar>Precies, ja.</v>
+
+00:49:55.746 --> 00:50:24.696
+<v Michiel Trimpe>Ja, en die kunnen we denk ik wel meenemen. Ik denk sowieso een soort opzet zullen we zullen we moeten geven hoe nu of ja, hoe opzet hoe nu verder. En inderdaad, we merken dat is eigenlijk in de laatste periode pas deze inzichten geland zijn met die viewers van hé, maar je hebt er al veel meer dan alleen een ODRL omschrijvingje van je bestaande technische beleid. Dus ik denk dat we daar wel kunnen kijken of hier een eh nou, een pitch deck of iets voor neer kunnen zetten.</v>
+
+00:50:26.966 --> 00:50:49.606
+<v Michiel Trimpe>Ja, want ik denk dat je dat het juist heel erg helpt om die technische implementaties die we overal al hebben en die we ook elke keer weer opnieuw maken, goed te koppelen aan waarom eigenlijk. En welke wet of regel zijn we nou aan het uitvoeren? Wat stond er nou eigenlijk?</v>
+
+00:50:47.456 --> 00:50:47.896
+<v @1>Ja.</v>
+
+00:50:51.176 --> 00:51:32.366
+<v @1>eh gegevensdeel ehm eh middelen ingericht. Hè, maar hoe hoe hebben we nou overzicht over wat er over al die dingen heen gebeurt? Hè en en nou ja, en dan kunnen we de richting techniek gaan kijken, maar je kunt ook gaan kijken naar naar zo'n soort patroons. Waarom als we dat hebben, hè, dan hoeven we in feite niks aan te passen. Of misschien wel, of nou ja. Hè, maar begin begin nou eens hierin, want dan dan los je ook meteen een heleboel andere problemen ook op. Namelijk, waarom waarom waarom delen we dit eigenlijk? Ja, dat dat staat wel ergens, maar Ja. hoe hoe hoe hoe hebben we op zo'n manier eh dat bij elkaar dat we ook daarop kunnen sturen? En in control zijn.</v>
+
+00:51:33.926 --> 00:51:41.052
+<v Michiel Trimpe>Ja, want daarmee kan je ook voor zorgen dat de interpretatie van die wet- en regelgeving op een gegeven moment een beetje kan harmoniseren.</v>
+
+00:51:40.366 --> 00:51:40.766
+<v @1>Ja.</v>
+
+00:51:41.052 --> 00:51:57.526
+<v Michiel Trimpe>Eh want dat gaat zichtbaar maken dat je wellicht dezelfde regel of dezelfde eh bepaling voor verschillende eh datasets of verschillende applicaties anders aan het interpreteren bent en ook een andere maatregelen op aan het nemen. Ja. En en dat inzicht is denk ik al heel waardevol.</v>
+
+00:51:58.426 --> 00:52:04.506
+<v @1>Of of of dat je dat je bij wijze dat je in verantwoording A en verantwoording B gewoon eigenlijk verschillende dingen loopt te loopt te beweren.</v>
+
+00:52:05.166 --> 00:52:05.566
+<v Michiel Trimpe>Ja.</v>
+
+00:52:06.436 --> 00:52:19.696
+<v Rens Kievit>Ik ik haak hier even op, want die loopt volgens mij ook daar rond, want hier zijn natuurlijk al genoeg projecten voor die met uniforme identificering of met rules as code eh voor wet- en regelgeving bezig zijn.</v>
+
+00:52:19.816 --> 00:52:19.896
+<v @1>Hm.</v>
+
+00:52:19.886 --> 00:52:24.566
+<v Rens Kievit>Als we die kant op ook gaan of mocht zo'n werkgroep als dit die kant op gaan, is het dan interessant om te gaan werken met partijen zoals Regelrecht eh om dat verder te ontdekken?</v>
+
+00:52:25.506 --> 00:52:32.886
+<v Michiel Trimpe>Ja, ik zat er ook net aan te denken, maar Regelrecht gaat meer over de verwerking zelf. Hè, dus hoe</v>
+
+00:52:29.596 --> 00:52:29.916
+<v Rens Kievit>Ja.</v>
+
+00:52:34.696 --> 00:52:46.696
+<v Michiel Trimpe>En en die heeft inzicht dat die verantwoording ehm ja vrij goed traceerbaar is. Dus je zou bijna kunnen zeggen op het moment dat je via Regelrecht iets laat uitvoeren, dan kan je de de policies eh die daar gehandhaafd worden, die kan je er zo ongeveer vanaf leiden.</v>
+
+00:52:47.536 --> 00:52:48.226
+<v Rens Kievit>Ja, precies, exact dat.</v>
+
+00:52:48.376 --> 00:53:00.739
+<v Michiel Trimpe>Maar maar zolang we die nog niet overal uitvoeringsorganisaties met door Regelrecht gemaakte code in de lucht zijn, ga je een heel transitieproces door van je bestaande landschap.</v>
+
+00:52:56.366 --> 00:52:57.006
+<v Rens Kievit>Nee, precies.</v>
+
+00:53:00.426 --> 00:53:00.736
+<v @1>Precies.</v>
+
+00:53:00.739 --> 00:53:06.326
+<v Michiel Trimpe>En dan helpt dan is dit aan het helpen om inzicht te geven in wat waar gebeurt op basis van welke bepalingen.</v>
+
+00:53:07.696 --> 00:53:10.896
+<v Rens Kievit>Ja, ja, goed. Ja, ik zal dat te ver in de toekomst denken misschien ook.</v>
+
+00:53:10.296 --> 00:53:28.016
+<v @1>Precies. Regelrecht hebben we hier ook naar gekeken. Hè, eh het het het is het is natuurlijk heel mooi en heel prachtig. Maar hè eh eh eh om om om dat het zou onze hele gegevenshuishouding beschrijving overhoop halen. En dat dat gaat niet eh 1 2 3 gebeuren.</v>
+
+00:53:32.146 --> 00:53:44.413
+<v Michiel Trimpe>Ik ik denk ook dat Regelrecht heel erg kan dus dat dit heel erg kan helpen om stappen te nemen bij Regelrecht. Want dat gaat niet in één keer overal. Dus dat betekent dat als je ergens een Regelrecht</v>
+
+00:53:42.496 --> 00:53:42.576
+<v @1>Ja.</v>
+
+00:53:44.413 --> 00:53:54.110
+<v Michiel Trimpe>Stel je ergens een blok in je proces eh via Regelrecht zou doen, ook dat heeft weer informatie nodig van een andere plek. En hiermee kan je dan weer beschrijven onder welke condities dat kan en</v>
+
+00:53:51.946 --> 00:53:52.186
+<v @1>Ja.</v>
+
+00:53:54.110 --> 00:54:04.126
+<v Michiel Trimpe>die die verbinding leggen tussen Regelrecht implementatie en</v>
+
+00:54:05.706 --> 00:55:57.536
+<v Marcel Molenaar>op aan te vullen. Kijk eh er is ook nu het eh het afsprakenstelsel IAM Rijksbreed hè, of Rijksbreed IAM, weet ik veel in welke volgorde dat is. Daar ik ik ben er ook een beetje in betrokken. Maar daar krijg je dus op een gegeven moment dat je een een een federatief eh stelsel krijgt waardoor waarbij je eh diensten van elkaar kan kan aanroepen. Maar ik heb ook elke keer aangegeven, ja, eh ik wil dan ook ergens weten van eh wat voor tenminste ik moet ook eh eh als als aanbieder van die dienst moet ik ook controles doen. Eh dus ik ik kijk dan weer vanuit security en en dat soort dingen, maar dan moet ik weer weten, hé, welke attributen heb ik dan nodig? Die moeten wel worden meegeleverd, want voor een deel zijn het attributen van de van de aanvrager. En eh dus en dan wil je daar weer eh een een centrale beschrijving van hebben. En ehm en eh van van wat er dan nodig is. Dus met andere woorden, er er er komt een catalogus van diensten die je kan aanroepen. Eh eigenlijk wat je bij eHerkenning en DigiD ook hebt, hè, daar heb je ook gewoon eh per per dienst heb je bijvoorbeeld een een LoA die je die je aan kan geven. Nou, dat is veel eh veel minder dan dan hier, maar ik denk dat dat dat soort dingen, ja, daar wil je eigenlijk eh die regels die die ja, die die die worden toch breder toegepast en die ja, die daar wil je inzicht in geven. In ieder geval bijvoorbeeld welke attributen je mee moet leveren. Eh en waar die aan moeten voldoen enzo. Dus ik kan me heel goed voorstellen dat dit daar ook een hele praktische eh eh heel praktisch nut in kan hebben, weet je. In het delen daarvan, met name als je dat geautomatiseerd in in ehm ja, in een ehm eh in een policytaaltje als OPA of weet ik veel wat kan eh kan eh kan ehm omzetten.</v>
+
+00:55:59.696 --> 00:56:03.456
+<v Marcel Molenaar>Nou, dan wordt het denk ik ook echt heel zinvol waardoor iedereen er wat aan heeft.</v>
+
+00:56:07.166 --> 00:56:09.566
+<v @1>We hebben nog één minuut.</v>
+
+00:56:08.886 --> 00:56:09.246
+<v Michiel Trimpe>Ja.</v>
+
+00:56:11.276 --> 00:56:40.416
+<v Michiel Trimpe>Ja, ik denk dat dit dit is op zich denk ik wel de de af afronding inderdaad. Dus eh dat we ieders feedback hebben gehoord. Hans, jij bent heb je jou nog overgeslagen, maar ja, volgens mij speelde bij eh ergens sowieso mogelijk nog een PSC, dus dat kunnen we kijken wat daar uitkomt. Ik denk dat de afronding inderdaad is dat nou, in ieder geval de deelnemers hier de de meerwaarde ziet, wat Stefan zojuist vanuit de organisatie, welke richting we op kunnen werken.</v>
+
+00:56:42.966 --> 00:57:21.336
+<v Michiel Trimpe>En ik denk ja, jouw eh samenvatting ja, laten we eh aansturen op eh ruimte bieden voor de werkgroepen volgend jaar gewoon zijn ding af te kunnen maken. Ehm maar wel zorgen dat in ieder geval de kennis geborgd is en achtergelaten wordt. Mocht het mocht er een gat vallen. Mocht er een gat vallen. Dat eh dat daarna toch wel weer opgepakt kan worden. En dan gaan er altijd dingen verloren, want je krijgt je nooit meer de precies dezelfde mensen terug. Dat is dan de ellende die je dan hebt. Ja. Hè, dus het hangt af van de mensen die daaraan meedoen, maar dat we eh nou ja, dat we ook ook als dat zich voordoet, eh eh toch nog eh het weer goed kunnen oppakken.</v>
+
+00:57:22.376 --> 00:57:23.776
+<v @1>Is goed. Dankjewel.</v>
+
+00:57:23.976 --> 00:57:25.176
+<v Michiel Trimpe>Tot de volgende keer.</v>
+
+00:57:24.766 --> 00:57:25.646
+<v @1>Hoi.</v>
+
+00:57:26.406 --> 00:57:28.166
+<v Marcel Molenaar>Ik ook. Tot ziens. Hoi.</v>
+
+00:57:29.346 --> 00:57:31.906
+<v Rens Kievit>Veel plezier nog eh daar op de fieldlab.</v>
+
+00:57:31.836 --> 00:57:33.156
+<v Michiel Trimpe>Dankjewel.</v>
