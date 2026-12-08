@@ -38,7 +38,7 @@ type: 'chapter'
 {{< /chapter/section >}}
 
 {{< chapter/section title="Doel" level="3">}}
-Projectfase 3 heeft de volgende doel:
+Projectfase 3 heeft het volgende doel:
 
 > Rond het project FTV-standaarden in 2026 af conform de oorspronkelijke projectdoelstelling en draag daarbij samen met de bestaande community zorg voor de ontwikkeling van een derde standaard: het Register Toegangsbeleid
 
@@ -77,9 +77,31 @@ Voor 2026 zijn de volgende activiteiten voorzien:
 
 {{< chapter/section title="Resultaten" level="3">}}
 
-- 6 Maart 2026: aanbieding NLGOV AuthZEN aan Forum Standaaardisatie
-- 28 augustus 2026: vaststelling NLGOV AuthZEN door PGDI
-- 7 september: oplevering OpenFTV aan FDS Simulatieomgeving
+De bovengenoemde activiteiten zijn deels voltooid, en deels niet. Hier volgt een opsomming per punt. 
+
+- **NLGOV AuthZEN** en **Authorisation Decision Log** zijn door de PGDI officieel vastgesteld op 28 augustus 2026. Daarmee zijn ze opgenomen in de GDI. 
+  
+  NLGOV AuthZEN is op 6 maart 2026 aangeboden aan Forum Standaardisatie, en Authorisation Decision Log op 9 november. De behandeling door Forum Standaardisatie staat gepland voor Q1 2027
+- Als standaard voor het **Register Toegangsbeleid** is ODRL-AP-NL opgezet. Vanuit onder andere de FTV-werkgroep is een aparte schrijversgroep naar voren gekomen. De standaard is nog niet klaar voor interne consultatie. In 2027 gaat de schrijversgroep door onder voorzitterschap van Danny Greefhorst (MinBZK).
+- Het FTV-gedachtegoed is **actief uitgedragen**. Er is gesproken met een breed palet van landelijke overheden (o.a. Defensie, JenV), uitvoeringsorganisaties (o.a. UWV, RvIG en iWlz), gemeenten (o.a. Utrecht, Den Haag, Haarlem) en leveranciers (o.a Maykin, Ritense, WeAreFrank!). Er zijn vooral presentaties gegeven over hoe FTV werkt en wat ermee te behalen is, soms een Proof of Concept, en bij een aantal organisaties ook in detail over de implementatie- en organisatorische werkzaamheden. 
+  
+  Er is echter nergens nog gekomen tot productie of verregaande implementatie. Het projectteam constateert dat de urgentie van autorisatie niet voldoende gevoeld wordt om tot actie over te gaan. Beveiliging wordt vooral op de onderliggende niveaus van encryptie en authenticatie gevoerd, en de inhoudelijke autorisatie blijft achter.
+- Er is vanaf 1 juli doorlopend gewerkt aan de verbetering van **OpenFTV** als product. Vanaf 1 augustus is elke twee weken een release uitgebracht die inclusief documentatie beschikbaar is gesteld.
+- De proefopstelling inclusief alle demonstratiescenario's is op 7 september werkend opgeleverd in de **FDS-Simulatieomgeving**. Deze is sindsdien elke twee weken geüpdatet met de release van OpenFTV en verbeteringen in de demonstratie zelf.
+- Er is een **aanbestedingstraject** voor UWV mede begeleid, waar een keus voor een leverancier gekozen is.
+- Qua **kennisborging**:
+  - De kennis over de standaarden is geborgd bij Logius. 
+  - De kennis van de werkwijze en de opgedane ervaringen in de verschillende praktijkproeven is samengebracht in deze website welke is geborgd bij het FDS.
+  - De software en kennis van OpenFTV is nog niet geborgd. Voor Q1 2027 is gemeente Utrecht bereid gevonden ontwikkeling en eigenaarschap van OpenFTV te dragen, daarna moet opnieuw gezocht worden.
 
 {{< /chapter/section >}}
 
+{{< chapter/section title="Conclusie" level="3">}}
+
+Alle **projectdoelstellingen zijn behaald**, met uitzondering van het voltooien van ODRL-AP-NL. Er is een schrijversgroep met permanente voorzitter die dit werk zal voltooien in Q1 en Q2 2027.
+
+Tegelijk **blijft adoptie achter**, door gebrek aan urgentie. Advies is om klaar te zijn voor als een incident of beleidswijziging de urgentie voelbaar maakt. De kennis op deze website is daarbij het beste instrument.
+
+Andere aandachtspunt is dat de investering in **OpenFTV verloren dreigt te gaan**. Er is geen organisatie gevonden die het beheer wil doen, en de community is niet sterk genoeg om beheer zelf te dragen.
+
+{{< /chapter/section >}}
