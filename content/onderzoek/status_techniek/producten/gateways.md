@@ -4,7 +4,7 @@ title: "API-gateways"
 ---
 
 {{< chapter/section title="API-gateways als PEP" level="1" >}}
-Een Policy Decision Point (PDP) beslist, maar iemand moet die beslissing ook afdwingen: de Policy Enforcement Point (PEP). Bij gegevensuitwisseling via API's ligt het voor de hand om de PEP in de API-gateway te leggen, die toch al elk verzoek ziet. De [Proefopstelling](/ftv/toepassen/proefopstelling) gebruikt daarvoor Kong, met een eigen plug-in van [OpenFTV](/ftv/toepassen/openftv) die de PDP via [AuthZEN](/ftv/methodiek/authzen-nlgov) aanroept.
+Een Policy Decision Point (PDP) beslist, maar iemand moet die beslissing ook afdwingen: het Policy Enforcement Point (PEP). Bij gegevensuitwisseling via API's is het in het kader van defense in depth gewenst om in ieder geval een PEP in de API-gateway te leggen, die toch al elk verzoek ziet. De [Proefopstelling](/ftv/toepassen/proefopstelling) gebruikt daarvoor Kong, met een eigen plug-in van [OpenFTV](/ftv/toepassen/openftv) die de PDP via [AuthZEN](/ftv/methodiek/authzen-nlgov) aanroept.
 
 Overheidsorganisaties gebruiken ook andere gateways. Daarom is onderzocht welke gateways AuthZEN al ondersteunen, hoe dat anders toe te voegen is, en wat er nodig is om Kong in de Proefopstelling te vervangen. Het gaat om de gateways die het project als gangbaar heeft aangemerkt: OpenFSC, Broadcom Layer7, Tyk, Envoy, Amazon API Gateway, WSO2 en Zuplo. Daarnaast zijn Azure API Management, Google Apigee, Gravitee, Istio, Apache APISIX, NGINX en Traefik bekeken.
 

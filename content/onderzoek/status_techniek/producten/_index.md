@@ -7,15 +7,15 @@ title: "Producten"
 
 Toegangsverlening is een groeimarkt. Gedistribueerde architectuur met microservices en in het algemeen toenemende gegevensuitwisseling maken dat er een sterk toenemende vraag is naar praktische oplossingen. Commerciële partijen zien dat implementatie technisch en organisatorisch lastig is en springen daarop in. Er zijn gesloten implementaties van open standaarden gekomen, open implementaties zijn gesloten en er worden betaalde diensten en extensies op open implementaties geboden.
  
-Hier volgt een inventarisatie van de beschikbare producten verdeeld in [beslispunten (PDP)](beslispunten) en [beheermodules](beheer), gevolgd door de [API-gateways](#gateways) die als Policy Enforcement Point (PEP) kunnen dienen.
+Hier volgt een inventarisatie van de beschikbare producten verdeeld in [beslispunten (PDP)](#beslispunten) en [beheermodules](#beheer), gevolgd door de [API-gateways](#gateways) die als Policy Enforcement Point (PEP) kunnen dienen.
 {{< /chapter/section >}}
 
 {{< chapter/section title="Beslispunten" id="beslispunten" level="3">}} 
-Er zijn veel implementaties beschikbaar. Voor de test is gekozen voor de partijen die opvallen als ‘grootste’. Dat begrip is relatief: Amazon Verified Permissions is waarschijnlijk het grootst in aantal transacties, omdat het toegang tot AWS regelt. Open Source Agent (OPA) daarentegen is leidend in aantal downloads en implementaties.
+Er zijn veel implementaties beschikbaar. Voor de test is gekozen voor de partijen die opvallen als ‘grootste’. Dat begrip is relatief: Amazon Verified Permissions is waarschijnlijk het grootst in aantal transacties, omdat het toegang tot AWS regelt. Open Policy Agent (OPA) daarentegen is leidend in aantal downloads en implementaties.
 Dit zijn de geteste implementaties met de daarbij behorende regeltalen:
 
 - [Amazon Verified Permissions](https://aws.amazon.com/verified-permissions/) is de policy engine van Amazon en gebruikt de taal Cedar.
-- [Cerbos](https://www.cerbos.dev/) is de Policy Based Access Control (PBAC)-oplossing van Google en maakt gebruik van CEL.
+- [Cerbos](https://www.cerbos.dev/) is een Policy Based Access Control (PBAC)-oplossing op basis van de door Google ontwikkelde taal CEL.
 - [OPA](https://www.openpolicyagent.org/) is de engine van Styra, de bedenker van Rego.
 - [OpenFGA](https://openfga.dev/) is gebaseerd op Zanzibar, het Relationship Based Access Control (ReBAC)-project van Google.
 - [Keycloak](https://www.keycloak.org/docs/latest/authorization_services/index.html), een open source platform.
@@ -41,7 +41,7 @@ Voor dit onderzoek zijn verschillende partijen benaderd met het verzoek om infor
 | [Styra](styra)                                                                     | [Brochure]({{< param baseDirectory >}}documents/styra.pdf)        |
 | [PlainID](plainid)                                                                 | [Brochure]({{< param baseDirectory >}}documents/plainid.pdf)      |
 | [Axiomatics](axiomatics)                                                           | [Brochure]({{< param baseDirectory >}}documents/axiomatics.pdf)   |
-| [PingID](https://www.pingidentity.com/en/platform/capabilities/authorization.html) | [Brochure]({{< param baseDirectory >}}documents/pingid.pdf)       |
+| [Ping Identity](https://www.pingidentity.com/en/platform/capabilities/authorization.html) | [Brochure]({{< param baseDirectory >}}documents/pingid.pdf)       |
 | [NextLabs](https://www.nextlabs.com/products/cloudaz-policy-platform/)             | [Brochure]({{< param baseDirectory >}}documents/nextlabs.pdf)     |
 | [Thales](https://cpl.thalesgroup.com/access-management/externalized-authorization) | [Brochure]({{< param baseDirectory >}}documents/thales.pdf)       |
 | [Immuta](https://www.immuta.com/)                                                  | [Link](https://www.immuta.com/product/policy-entitlement-engine/) |
@@ -54,7 +54,7 @@ Voor dit onderzoek zijn verschillende partijen benaderd met het verzoek om infor
 
 {{< chapter/section title="AuthZEN compliance" level="3">}}
 
-De AuthZEN werkgroep houdt een doorlopende test van software die aan de standaard zegt te voldoen. Op de zogenaamde [interop website](https://authzen-interop.net/) is de laatste stand van zaken te zien. Leveranciers brengen de laatste versie van hun software in, die dan via de AuthZEN methode wordt aangesproken. Op die manier is onafhankelijk te checken welke software welke endpoints correct implementeert.
+De AuthZEN-werkgroep houdt een doorlopende test van software die aan de standaard zegt te voldoen. Op de zogenaamde [interop website](https://authzen-interop.net/) is de laatste stand van zaken te zien. Leveranciers brengen de laatste versie van hun software in, die dan via de AuthZEN methode wordt aangesproken. Op die manier is onafhankelijk te checken welke software welke endpoints correct implementeert.
 
 Naast PDP's test de interop ook [API-gateways](https://authzen-interop.net/docs/intro#api-gateways) als PEP. Aan die test, tijdens Gartner IAM Londen 2025, deden zeven gateways mee: AWS API Gateway, Envoy, Kong, Layer7, Tyk, WSO2 en Zuplo. Van de PDP's die FTV heeft getest, deden Amazon Verified Permissions, Cerbos en OpenFGA daaraan mee, OPA en Keycloak niet.
 
