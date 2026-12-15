@@ -20,7 +20,7 @@ type: 'chapter'
       <a href="../fase1">Fase 1</a> 
    </p>
 </div>
-<div class="sutrecht-paragraph pt-1 sub-navigation-tab bg-rhc-color-geel-50">
+<div class="utrecht-paragraph pt-1 sub-navigation-tab bg-rhc-color-geel-50">
    <p>
       <a href="../fase2">Fase 2</a>
    </p>
@@ -48,8 +48,8 @@ Projectfase 3 heeft het volgende doel:
 
 Voor 2026 zijn de volgende activiteiten voorzien:
 
--	Begeleiden van het vaststellingsproces van de eerste twee standaarden: AuthZEN NL Gov en Authorization Decision Log;
--	aanleveren aan de MIDO governance (minimaal een afgeronde consultatie fase) van de derde standaard; het Register Toegangsbeleid;
+-	Begeleiden van het vaststellingsproces van de eerste twee standaarden: NLGov AuthZEN en Authorization Decision Log;
+-	aanleveren aan de MIDO governance (minimaal een afgeronde consultatiefase) van de derde standaard; het Register Toegangsbeleid;
 -	uitdragen van het geheel van werkwijzen en standaarden;
 -	verder uitwerken van de proefopstelling voor demonstratie in de simulatieomgeving van het FDS, waarin ook alle facetten beproefd en aangetoond kunnen worden;
 -	beleggen van het beheer van deze proefopstelling bij het FDS-project
@@ -63,7 +63,7 @@ Voor 2026 zijn de volgende activiteiten voorzien:
 {{< chapter/section title="Randvoorwaarden en risico’s" level="3">}}
 
 -	de simulatieomgeving blijft beschikbaar voor de proefopstelling
--	er blijft een ontwikkelomgeving beschikbaar op dezelfde wijze als nu gebruik wordt gemaakt van de Common Ground Gitlab omgeving
+-	er blijft een ontwikkelomgeving beschikbaar op dezelfde wijze als nu gebruik wordt gemaakt van de Common Ground GitLab-omgeving
 -	Logius neemt de standaarden in beheer
 
 
@@ -79,11 +79,11 @@ Voor 2026 zijn de volgende activiteiten voorzien:
 
 De bovengenoemde activiteiten zijn deels voltooid, en deels niet. Hier volgt een opsomming per punt. 
 
-- **NLGOV AuthZEN** en **Authorisation Decision Log** zijn door de PGDI officieel vastgesteld op 28 augustus 2026. Daarmee zijn ze opgenomen in de GDI. 
+- **NLGov AuthZEN** en **Authorization Decision Log** zijn door de PGDI officieel vastgesteld op 28 augustus 2026. Daarmee zijn ze opgenomen in de GDI. 
   
-  NLGOV AuthZEN is op 6 maart 2026 aangeboden aan Forum Standaardisatie, en Authorisation Decision Log op 9 november. De behandeling door Forum Standaardisatie staat gepland voor Q1 2027
+  NLGov AuthZEN is op 6 maart 2026 aangeboden aan Forum Standaardisatie, en Authorization Decision Log op 9 november. De behandeling door Forum Standaardisatie staat gepland voor Q1 2027.
 - Als standaard voor het **Register Toegangsbeleid** is ODRL-AP-NL opgezet. Vanuit onder andere de FTV-werkgroep is een aparte schrijversgroep naar voren gekomen. De standaard is nog niet klaar voor interne consultatie. In 2027 gaat de schrijversgroep door onder voorzitterschap van Danny Greefhorst (MinBZK).
-- Het FTV-gedachtegoed is **actief uitgedragen**. Er is gesproken met een breed palet van landelijke overheden (o.a. Defensie, JenV), uitvoeringsorganisaties (o.a. UWV, RvIG en iWlz), gemeenten (o.a. Utrecht, Den Haag, Haarlem) en leveranciers (o.a Maykin, Ritense, WeAreFrank!). Er zijn vooral presentaties gegeven over hoe FTV werkt en wat ermee te behalen is, soms een Proof of Concept, en bij een aantal organisaties ook in detail over de implementatie- en organisatorische werkzaamheden. 
+- Het FTV-gedachtegoed is **actief uitgedragen**. Er is gesproken met een breed palet van landelijke overheden (o.a. Defensie, JenV), uitvoeringsorganisaties (o.a. UWV, RvIG en iWlz), gemeenten (o.a. Utrecht, Den Haag, Haarlem) en leveranciers (o.a. Maykin, Ritense, WeAreFrank!). Er zijn vooral presentaties gegeven over hoe FTV werkt en wat ermee te behalen is, soms een Proof of Concept, en bij een aantal organisaties ook in detail over de implementatie- en organisatorische werkzaamheden. 
   
   Er is echter nergens nog gekomen tot productie of verregaande implementatie. Het projectteam constateert dat de urgentie van autorisatie niet voldoende gevoeld wordt om tot actie over te gaan. Beveiliging wordt vooral op de onderliggende niveaus van encryptie en authenticatie gevoerd, en de inhoudelijke autorisatie blijft achter.
 - Er is vanaf 1 juli doorlopend gewerkt aan de verbetering van **OpenFTV** als product. Vanaf 1 augustus is elke twee weken een release uitgebracht die inclusief documentatie beschikbaar is gesteld.
@@ -102,6 +102,6 @@ Alle **projectdoelstellingen zijn behaald**, met uitzondering van het voltooien 
 
 Tegelijk **blijft adoptie achter**, door gebrek aan urgentie. Advies is om klaar te zijn voor als een incident of beleidswijziging de urgentie voelbaar maakt. De kennis op deze website is daarbij het beste instrument.
 
-Andere aandachtspunt is dat de investering in **OpenFTV verloren dreigt te gaan**. Er is geen organisatie gevonden die het beheer wil doen, en de community is niet sterk genoeg om beheer zelf te dragen.
+Een ander aandachtspunt is dat de investering in **OpenFTV verloren dreigt te gaan**. Er is geen organisatie gevonden die het beheer wil doen, en de community is niet sterk genoeg om beheer zelf te dragen.
 
 {{< /chapter/section >}}
