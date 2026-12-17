@@ -56,14 +56,16 @@ In Rego ziet dat er zo uit:
 
 ```rego
 
-context := {"obligations": [{
-    "type": "custom",
-    "id": "laadpaalvelden",
-    "properties": {
-        "action": "filter_fields",
-        "keep": ["bsn", "voornamen", "geslachtsnaam", "gemeente", "volwassen"],
-    },
-}]}
+permit := true
+
+obligations contains {
+	"type": "custom",
+	"id": "laadpaalvelden",
+	"properties": {
+		"action": "keep_fields",
+		"keep": ["bsn", "voornamen", "geslachtsnaam", "gemeente", "volwassen"],
+	},
+}
 
 ```
 
@@ -75,22 +77,15 @@ context := {"obligations": [{
 
 Aanvragen van de laadpaalvergunningen is alleen toegestaan aan medewerkers van de afdeling burgerzaken. Welke afdelingen iemand werkt is geconfigureerd in het gebruikersbeheer, en kan in de beleidsregel uitgelezen worden als eigenschap van de Principal.
 
-```cedar
+```rego
 
-@reason("afdeling")
-forbid (
-    principal,
-    action == name::"aanvragen",
-    resource is laadpaalAanvraag
-)
-unless {
-    principal has afdeling &&
-    principal.afdeling == "Burgerzaken"
-};  
+deny contains "afdeling" if not afdeling_burgerzaken
+
+afdeling_burgerzaken if input.subject.attributes.afdeling == "Burgerzaken"
 
 ```
 
-[Link naar repository](https://gitlab.com/digilab.overheid.nl/ecosystem/ftv/open-ftv/-/blob/main/demo/gemeente-vlierdam/manager/policies/laadpaal-aanvragen-afdeling.cedar?ref_type=heads).
+[Link naar repository](https://gitlab.com/digilab.overheid.nl/ecosystem/ftv/open-ftv/-/blob/main/demo/gemeente-vlierdam/manager/policies/laadpaal-aanvragen-afdeling.rego).
 
 {{< /chapter/section >}}
 
@@ -98,40 +93,40 @@ unless {
 
 Voor het beheer van de vergunningen heeft de gemeente een opleiding gemaakt, en het met goed gevold afleggen van het bijbehorende examen is vereist voor het aanvragen van een vergunning.
 
-```cedar
+```rego
 
-@reason("opleiding")
-forbid (
-    principal,
-    action == name::"aanvragen",
-    resource is laadpaalAanvraag
-)
-unless {
-    principal has "laadpaal-opleiding"
-};
+deny contains "opleiding" if {
+	input.subject.attributes.afdeling == "Burgerzaken"
+	object.get(input.subject.attributes, "laadpaal-opleiding", "") == ""
+}
+
 
 ```
 
-[Link naar repository](https://gitlab.com/digilab.overheid.nl/ecosystem/ftv/open-ftv/-/blob/main/testdata/apps/gemeente-vlierdam/manager/policies/laadpaal-aanvragen-opleiding.cedar).
+[Link naar repository](https://gitlab.com/digilab.overheid.nl/ecosystem/ftv/open-ftv/-/blob/main/testdata/apps/gemeente-vlierdam/manager/policies/laadpaal-aanvragen-opleiding.rego).
 
 Daarnaast mag het diploma mag niet meer dan een jaar oud zijn. 
 
-```cedar
+```rego
+deny contains "verlopen opleiding" if {
+	input.subject.attributes.afdeling == "Burgerzaken"
+	object.get(input.subject.attributes, "laadpaal-opleiding", "") != ""
+	not opleiding_recent
+}
 
-@reason("verlopen opleiding")
-forbid (
-    principal,
-    action == name::"aanvragen",
-    resource is laadpaalAanvraag
-)
-unless {
-    context has now &&
-    datetime(context.now).durationSince(datetime(principal["laadpaal-opleiding"])) <= duration("365d")
-};
+opleiding_recent if {
+	opgeleid := datum(input.subject.attributes["laadpaal-opleiding"])
+	time.parse_rfc3339_ns(input.context.now) - opgeleid <= ((365 * 24) * 3600) * 1000000000
+}
+
+# the IAM gives the date of the opleiding without a time.
+datum(waarde) := time.parse_rfc3339_ns(waarde) if contains(waarde, "T")
+
+datum(waarde) := time.parse_ns("2006-01-02", waarde) if not contains(waarde, "T")
 
 ```
 
-[Link naar repository](https://gitlab.com/digilab.overheid.nl/ecosystem/ftv/open-ftv/-/blob/main/testdata/apps/gemeente-vlierdam/manager/policies/laadpaal-aanvragen-opleiding-verlopen.cedar).
+[Link naar repository](https://gitlab.com/digilab.overheid.nl/ecosystem/ftv/open-ftv/-/blob/main/testdata/apps/gemeente-vlierdam/manager/policies/laadpaal-aanvragen-opleiding-verlopen.rego).
 
 {{< /chapter/section >}}
 
@@ -145,29 +140,24 @@ Dit besluit is op gemeenteniveau, niet op doelbindingniveau. De gemeente moet ze
 
 ```rego
 
-package doelbinding["identificatie-en-ingezetenschap"]
+default permit := false
 
-import rego.v1
+permit if input.context.grondslag == "grondslag-taak-van-algemeen-belang-of-uitoefening-van-openbaar-gezag"
 
-allow := true
+deny contains "RvIG verstrekt alleen BRP-gegevens met de grondslag taak van algemeen belang of uitoefening van openbaar gezag" if not permit
 
 ```
 
-[Link naar repository](https://gitlab.com/digilab.overheid.nl/ecosystem/ftv/open-ftv/-/blob/main/demo/rvig/manager/policies/brp-access.rego?ref_type=heads).
+[Link naar repository](https://gitlab.com/digilab.overheid.nl/ecosystem/ftv/open-ftv/-/blob/main/demo/rvig/manager/policies/brp-access.rego).
 
 Een beperking die wel opgelegd wordt is dat alleen ingezetenen van de eigen gemeente mogen worden ingezien. RvIG controleert daarop door de 'afnemersindicatie', een unieke nummering van afnemers waarvan Vlierdam er een is, te vergelijken met de 'gemeentecode' die bij elke burger is opgenomen.
 
 ```rego
 
-package doelbinding["identificatie-en-ingezetenschap"]
-
-import rego.v1
-
-allow := true
 
 ```
 
-[Link naar repository](https://gitlab.com/digilab.overheid.nl/ecosystem/ftv/open-ftv/-/blob/main/demo/rvig/manager/policies/brp-access.rego?ref_type=heads).
+[Link naar repository](https://gitlab.com/digilab.overheid.nl/ecosystem/ftv/open-ftv/-/blob/main/demo/rvig/manager/policies/brp-access.rego).
 
 {{< /chapter/section >}}
 
@@ -179,33 +169,34 @@ De meeste gemeenten, waaronder Vlierdam, mogen niet de kentekens van diplomatiek
 
 ```rego
 
-package doelbinding["laadinfra-verificatie"]
+default permit := false
 
-import rego.v1
+permit if {
+	not input.context.response
+	has_grondslag
+}
 
-default allow := false
-
-default reason := ""
-
-allow if not input.context.response
-
-allow if input.context.response.status >= 300
+permit if input.context.response.status >= 300
 
 # Scenario 1: RDW doesn't share diplomatic vehicles. Scenario 2 replaces this rule and the next with
-# `allow if input.context.response`, leaving it to the gemeente to show them to the Gemeentesecretaris only.
-allow if {
-is_array(input.context.response.body)
-not has_diplomatic_vehicle
+# `permit if input.context.response`, leaving it to the gemeente to show them to the Gemeentesecretaris only.
+permit if {
+	is_array(input.context.response.body)
+	not has_diplomatic_vehicle
 }
 
 has_diplomatic_vehicle if {
-some voertuig in input.context.response.body
-voertuig.diplomatiek == true
+	some voertuig in input.context.response.body
+	voertuig.diplomatiek == true
 }
 
-reason := "RDW verstrekt geen gegevens over diplomatieke voertuigen" if not allow
+has_grondslag if input.context.grondslag == "grondslag-taak-van-algemeen-belang-of-uitoefening-van-openbaar-gezag"
 
-context := {"reason": reason} if reason != ""
+reason := "RDW verstrekt alleen BRV-gegevens met de grondslag taak van algemeen belang of uitoefening van openbaar gezag" if {
+	not has_grondslag
+} else := "RDW verstrekt geen gegevens over diplomatieke voertuigen"
+
+deny contains reason if not permit
 
 ```
 
