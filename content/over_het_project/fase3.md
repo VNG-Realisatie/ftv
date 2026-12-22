@@ -79,7 +79,7 @@ Voor 2026 zijn de volgende activiteiten voorzien:
 
 De bovengenoemde activiteiten zijn deels voltooid, en deels niet. Hier volgt een opsomming per punt. 
 
-- **NLGov AuthZEN** en **Authorization Decision Log** zijn door de PGDI officieel vastgesteld op 28 augustus 2026. Daarmee zijn ze opgenomen in de GDI. 
+- **NLGov AuthZEN** en **Authorization Decision Log** zijn door de PGDI officieel vastgesteld op 28 augustus 2026.
   
   NLGov AuthZEN is op 6 maart 2026 aangeboden aan Forum Standaardisatie, en Authorization Decision Log op 9 november. De behandeling door Forum Standaardisatie staat gepland voor Q1 2027.
 - Als standaard voor het **Register Toegangsbeleid** is ODRL-AP-NL opgezet. Vanuit onder andere de FTV-werkgroep is een aparte schrijversgroep naar voren gekomen. De standaard is nog niet klaar voor interne consultatie. In 2027 gaat de schrijversgroep door onder voorzitterschap van Danny Greefhorst (MinBZK).
@@ -88,7 +88,7 @@ De bovengenoemde activiteiten zijn deels voltooid, en deels niet. Hier volgt een
   Er is echter nergens nog gekomen tot productie of verregaande implementatie. Het projectteam constateert dat de urgentie van autorisatie niet voldoende gevoeld wordt om tot actie over te gaan. Beveiliging wordt vooral op de onderliggende niveaus van encryptie en authenticatie gevoerd, en de inhoudelijke autorisatie blijft achter.
 - Er is vanaf 1 juli doorlopend gewerkt aan de verbetering van **OpenFTV** als product. Vanaf 1 augustus is elke twee weken een release uitgebracht die inclusief documentatie beschikbaar is gesteld.
 - De proefopstelling inclusief alle demonstratiescenario's is op 7 september werkend opgeleverd in de **FDS-Simulatieomgeving**. Deze is sindsdien elke twee weken geüpdatet met de release van OpenFTV en verbeteringen in de demonstratie zelf.
-- Er is een **aanbestedingstraject** voor UWV mede begeleid, waar een keus voor een leverancier gekozen is.
+- Er is een **aanbestedingstraject** voor UWV mede begeleid, waar een keus voor een leverancier gemaakt is.
 - Qua **kennisborging**:
   - De kennis over de standaarden is geborgd bij Logius. 
   - De kennis van de werkwijze en de opgedane ervaringen in de verschillende praktijkproeven is samengebracht in deze website welke is geborgd bij het FDS.
@@ -98,10 +98,11 @@ De bovengenoemde activiteiten zijn deels voltooid, en deels niet. Hier volgt een
 
 {{< chapter/section title="Conclusie" level="3">}}
 
-Alle **projectdoelstellingen zijn behaald**, met uitzondering van het voltooien van ODRL-AP-NL. Er is een schrijversgroep met permanente voorzitter die dit werk zal voltooien in Q1 en Q2 2027.
+Alle **projectdoelstellingen zijn behaald**, met uitzondering van het voltooien van ODRL-AP-NL. Er is een schrijversgroep die dit werk zal voltooien in Q1 en Q2 2027.
 
-Tegelijk **blijft adoptie achter**, door gebrek aan urgentie. Advies is om klaar te zijn voor als een incident of beleidswijziging de urgentie voelbaar maakt. De kennis op deze website is daarbij het beste instrument.
+Tegelijk **blijft adoptie achter**. De noodzaak wordt erkend, zowel op landelijk niveau (JenV, RvIG, UWV) als op gemeentelijk niveau (Utrecht, Den Haag, Haarlem). Proeven wijzen de technische haalbaarheid ook uit. Organisatorisch en informatietechnisch wordt invoering echter als lastig gezien en minder urgent. Met de geborgde kennis op de FTV-website kunnen organisaties verder als het moment daar wel is.
 
-Een ander aandachtspunt is dat de investering in **OpenFTV verloren dreigt te gaan**. Er is geen organisatie gevonden die het beheer wil doen, en de community is niet sterk genoeg om beheer zelf te dragen.
+**OpenFTV heeft haar functie vervuld** als educatief instrument tijdens het project. Vanaf hier is het aan de community van huidige en toekomstige gebruikers om doorontwikkeling en inzet in de praktijk voort te zetten. Voor nu neemt Common Ground onder leiding van gemeente Utrecht het voortouw, en wordt er gezocht naar meer gemeenten en/of leveranciers die deel willen nemen.
+
 
 {{< /chapter/section >}}
