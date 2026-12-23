@@ -28,6 +28,11 @@ aliases:
       ODRL-AP-NL
    </p>
 </div> 
+<div class="utrecht-paragraph pt-1 sub-navigation-tab bg-rhc-color-groen-25">
+   <p>
+      <a href="../juridisch-kader">Juridisch</a>
+   </p>
+</div> 
 </div>
 
 {{< /chapter/header >}}
@@ -81,5 +86,5 @@ Een werkgroep van medewerkers van diverse overheidsorganisaties werkt ODRL-AP-NL
 
 {{< /chapter/section >}}
 
-{{< chapter/nextprevious  bg="bg-rhc-color-groen-25" previouslink="../adl" previoustitle="ADL" >}}
+{{< chapter/nextprevious  bg="bg-rhc-color-groen-25" previouslink="../adl" previoustitle="ADL" nextlink="../juridisch-kader" nexttitle="Juridisch kader">}}
 {{< /chapter/nextprevious >}}

@@ -55,6 +55,16 @@ FTV bouwt voort op internationale en open standaarden.
             </p>
         </a>
     </div>
+    <div class="section-home-box">
+        <a href="juridisch-kader">
+           <h2 class="nl-heading nl-heading--level-4 rhc-heading">
+              Juridisch kader
+           </h2>
+            <p class="utrecht-paragraph">
+                Hoe organisaties de rechtmatigheid van gegevensuitwisseling kunnen aantonen.
+            </p>
+        </a>
+    </div>
 </div>
 {{< /chapter/header >}}
 

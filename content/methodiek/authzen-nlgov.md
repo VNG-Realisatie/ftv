@@ -26,6 +26,11 @@ type: 'chapter'
       <a href="../odrl-ap-nl">ODRL-AP-NL</a>
    </p>
 </div> 
+<div class="utrecht-paragraph pt-1 sub-navigation-tab bg-rhc-color-groen-25">
+   <p>
+      <a href="../juridisch-kader">Juridisch</a>
+   </p>
+</div> 
 </div>
 
 {{< /chapter/header >}}
